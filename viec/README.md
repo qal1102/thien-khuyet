@@ -10,21 +10,16 @@ Linear: [Thiên Khuyết: vẽ hình và nâng cấp](https://linear.app/212aann
 
 ## Báo cáo
 
-Làm xong thì đẩy lên nhánh `nang-cap`, chuyển việc sang **In Review** và ghi báo cáo ngay dưới việc đó, đúng mẫu:
+Yêu cầu của dự án này nhẹ, xem mục "Mức yêu cầu" trong `README.md` ở gốc repo.
+
+Làm xong thì đẩy lên nhánh `nang-cap`, ghi hai ba dòng dưới việc đó trên Linear, tự chuyển sang **Done** rồi làm việc kế:
 
 ```text
-BÁO CÁO V__
-Đã làm: (việc thật sự xong, mỗi ý một dòng)
-Đã kiểm: (lệnh nào, kết quả ra sao)
-Chưa kiểm hoặc chưa xong: (nói thẳng, không có thì ghi "không")
-Tự quyết: (chỗ nào file việc không nói rõ, đã chọn gì)
-Xem ở: (mã commit, đường dẫn hình ghép)
-Việc tiếp theo: (đang nhận việc nào)
+V__ xong. Đã làm: ...
+Còn thiếu hoặc chưa kiểm: ... (không có thì ghi "không")
 ```
 
-Không vào được Linear thì lưu đúng mẫu đó vào `bao-cao/V__.md` rồi đẩy lên.
-
-Nộp xong thì nhận việc kế tiếp luôn, không ngồi chờ duyệt. Chỉ đạo diễn chuyển việc sang **Done**. Bị trả lại thì việc đó về **In Progress** kèm lý do, sửa nó trước rồi mới làm việc mới.
+Không vào được Linear thì ghi vào `bao-cao/V__.md`. Đạo diễn xem lại theo từng đợt, thấy chỗ cần sửa thì mở việc mới, không bắt làm lại từ đầu.
 
 ## 1. Dựng chỗ làm
 
@@ -74,6 +69,6 @@ Nộp xong thì nhận việc kế tiếp luôn, không ngồi chờ duyệt. Ch
 | Mã | Việc | Làm sau |
 |---|---|---|
 | [V24](V24.md) | Kiểm toàn bộ | mọi việc trên |
-| [V25](V25.md) | Ghép vào game chính | V24, đạo diễn đã duyệt |
+| [V25](V25.md) | Ghép vào game chính | V24, đạo diễn báo ghép |
 
 Giai đoạn 2, 3 và 4 làm xen kẽ được: hết lượt vẽ trong ngày thì chuyển sang việc mã.

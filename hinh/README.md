@@ -2,11 +2,13 @@
 
 194 hình, gói trong 137 lần vẽ: 5 hình mẫu, 123 hình lẻ, 9 tấm nhiều hình.
 
+Yêu cầu nhẹ: nhìn ra đúng cảnh, hợp tông là lấy, hỏng rõ mới vẽ lại, tối đa hai lần. Xem mục "Mức yêu cầu" trong `README.md` ở gốc repo.
+
 ## Làm theo thứ tự
 
-1. Vẽ năm hình mẫu trong `kich-ban/0-hinh-mau.md`, lưu vào `hinh/mau/`. Nét vẽ của cả game theo năm hình này, nên vẽ lại tới khi ưng.
+1. Vẽ năm hình mẫu trong `kich-ban/0-hinh-mau.md`, lưu vào `hinh/mau/`. Nét vẽ của cả game theo năm hình này, nên chăm nó hơn các hình khác một chút.
 2. Mở kịch bản của lô mình nhận, ví dụ `kich-ban/A.md`.
-3. Với từng hình: đính kèm hình mẫu ghi ở đầu lô, dán nguyên khối câu lệnh, chọn đúng khổ, độ phân giải 1K hoặc 2K.
+3. Với từng hình: đính kèm hình mẫu ghi ở đầu lô, dán nguyên khối câu lệnh, chọn đúng khổ, độ phân giải 1K là đủ.
 4. So với dòng **Người xem phải thấy**. Chưa ra ý đó thì sửa tiếp trong cùng cuộc trò chuyện, mỗi lần đổi một thứ và chốt bằng câu `Keep everything else exactly the same.`
 5. Lưu bản thô vào `hinh/tho/<khoá>.png`, tấm nhiều hình thì `hinh/tho/<mã tấm>.png`.
 6. Xử lý và ghi vào game:
@@ -16,7 +18,7 @@ pip install pillow numpy opencv-python-headless
 python3 hinh/xu.py con A      # còn thiếu hình nào
 python3 hinh/xu.py lam A      # thu nhỏ, lưu vào game/img
 python3 hinh/xu.py tam K1     # tách một tấm nhiều hình
-python3 hinh/xu.py bang A     # ghép tấm xem nhanh để nộp kèm báo cáo
+python3 hinh/xu.py bang A     # ghép tấm xem nhanh cả lô
 python3 hinh/xu.py ghi A      # ghi khoá vào game/images.js
 ```
 
@@ -32,9 +34,9 @@ python3 hinh/xu.py ghi A      # ghi khoá vào game/images.js
 
 - **Không bao giờ lộ mặt nhân vật chính.** Người chơi tự chọn mặt, tự chọn nam nữ. Nhân vật chính luôn quay lưng, ở xa, hoặc khuất trong bóng.
 - **Một hình một ý.** Người xem liếc một giây phải hiểu.
-- **Phần tư dưới của cảnh phải tối và yên**, vì chữ của game nằm ở đó.
+- **Phần tư dưới của cảnh nên tối và yên**, vì chữ của game nằm ở đó.
 - **Không có chữ nào trong hình**, kể cả chữ giả. Biển hiệu, bia mộ, thư từ để trống.
-- **Mặt người phải lành:** hai mắt cùng cỡ, thẳng hàng, nhìn cùng một chỗ; đếm đủ ngón tay. Hỏng thì vẽ lại, không vá.
+- **Mặt người phải lành:** hai mắt cùng cỡ, thẳng hàng, nhìn cùng một chỗ; không thừa tay.
 - **Người đẹp theo tính cách**, mỗi người một khuôn mặt, một kiểu áo. Không làm mười gương mặt búp bê giống nhau. Tất cả là người trưởng thành và mặc đủ áo.
 - **Không dùng hình của game khác làm mẫu**, không nhắc tên hoạ sĩ, phim, truyện trong câu lệnh.
 - Hình có dấu hiệu của công cụ ở góc thì chạy `xu.py lam <khoá> --logo` để cắt mép dưới.
