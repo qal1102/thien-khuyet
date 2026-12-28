@@ -1,0 +1,29 @@
+import json,glob,os,re
+from collections import defaultdict
+files=defaultdict(list)
+for f in glob.glob('/tmp/cov/*.json'):
+    for r in json.load(open(f))['result']:
+        if '/v4/' in r['url']: files[os.path.basename(r['url'])].append(r['functions'])
+for n in sorted(files):
+    if n in('nap.js','the.js'):continue
+    src=open(n,encoding='utf8').read().encode('utf-16-le')
+    L=len(src)//2; tot=None
+    for fs in files[n]:
+        cov=bytearray(b'\1'*L)
+        for fn in fs:
+            for r in fn['ranges']:
+                cov[r['startOffset']:r['endOffset']]=(b'\1' if r['count'] else b'\0')*(r['endOffset']-r['startOffset'])
+        tot=cov if tot is None else bytearray(a|b for a,b in zip(tot,cov))
+    s=open(n,encoding='utf8').read()
+    print('==',n,round(100*sum(tot)/L),'%')
+    i=0;out=[]
+    while i<L:
+        if not tot[i]:
+            j=i
+            while j<L and not tot[j]:j+=1
+            t=re.sub(r'\s+',' ',s[i:j]).strip()
+            if len(t)>90:out.append((s.count('\n',0,i)+1,len(t),t[:130]))
+            i=j
+        else:i+=1
+    if n!='engine.js' or 1:
+        for o in out[:45]:print('  ',o[0],o[1],o[2])

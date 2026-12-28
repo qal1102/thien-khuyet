@@ -1,0 +1,5 @@
+node_modules/
+hinh/tho/
+hinh/may/
+__pycache__/
+*.pyc

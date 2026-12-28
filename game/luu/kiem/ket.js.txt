@@ -1,0 +1,12 @@
+process.env.TMLOI='1';const {G,W,D,X}=require('/home/claude/v4/nap.js');const fs=require('fs');
+const R=Math.random,pk=a=>a[R()*a.length|0];let xau={};const chk=c=>{const t=JSON.stringify([c&&c.txt,c&&c.ch,c&&c.lua&&c.lua.map(x=>x.slice(0,2))]);const m=t&&t.match(/.{0,40}(undefined|NaN|\[object).{0,30}/);if(m)xau[m[0]]=1};
+const kq={};
+for(let v=0;v<120;v++){const s=JSON.parse(fs.readFileSync('/tmp/save2.json'));G.nap(s);const S=G.state(),L=S.L;S.hang=[];S.canh=null;L.r=19;L.t=3;L.xp=100;L.menh=3;L.manh=9;L.danhvong=900;L.tuoi=1000;L.y=Object.fromEntries(Object.keys(D.Y).slice(0,2).map(z=>[z,9]));L.tm=L.tm||{ten:'Thử Môn',dt:99,ct:{}};L.tm.danh=900;L.tm.dt=500;L.vv.atk=(L.vv.atk||0)+9e5;L.vv.hp=(L.vv.hp||0)+9e5;
+ const k=['va','pha','dao','sieu','luan','tong'][v%6];let r=W.f.v18di(k),n=0;kq[k]=kq[k]||{};const g=x=>kq[k][x]=(kq[k][x]||0)+1;
+ if(!r){g('null');continue}if(/Chưa đi được/.test(r.txt||'')){g(r.txt);continue}
+ while(n++<900){const c=S.canh;chk(c);if(c&&c.k==='het'){g('KẾT: '+(S.W.kiep.slice(-1)[0].ket||S.W.kiep.slice(-1)[0].ly));chk({txt:TKBIA(S.L)});G.sangKiep();G.taoDoi({ten:'B',gt:'f',anh:'mc_f',bc:'co',btv:'khong',than:'nong'});break}
+  if(!c){if(S.hang.length){G.tiep();continue}if(L.v18&&L.v18.td&&!L.v18.xong){const o=L.v18.td;const ng=W.T().ng.filter(p=>!p.chet&&!p.q);const viec=pk(['nam','muoi','muoi','luat','co','chon','thu','tai','bi','cho','duyen','roi0']);if(n>700){W.f.v18td('roi');continue}if(viec==='luat')W.f.v18td('luat',pk(['nhe','nang','linh','kho']));else if(viec==='tai'||viec==='bi'||viec==='cho')W.f.v18td(viec,pk(W.T().noi).id);else W.f.v18td(viec,pk(ng).id,pk(ng).id);if(!isFinite(o.diem)||o.diem<0)g('điểm sai '+o.diem);continue}
+   g('dừng, không kết');break}
+  if(c.k==='tran'){G.tuDanh();if(c.T.xong!=='thang')g('thua trận');G.xongTran()}else if(c.k==='chon'){const l=pk(c.lua.filter(x=>!x[4]));if(G[l[2]](...(l[3]||[]))===null&&S.canh===c)G.tiep()}else if(c.k==='vaotg'||!G.tiep()&&S.canh===c)S.canh=null}
+ if(n>=900)g('quá dài')}
+console.log(JSON.stringify(kq,null,1),Object.keys(xau));

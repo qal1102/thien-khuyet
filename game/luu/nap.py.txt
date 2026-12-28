@@ -1,0 +1,41 @@
+# mặt nạ tóc/da/áo + mốc mặt -> game
+import sys;sys.argv=[sys.argv[0]]+sys.argv[1:]
+import cv2,json,numpy as np,os
+import parse as Z
+R=json.load(open('lm.json'))
+IDS=[33,246,161,160,159,158,157,173,133,155,154,153,145,144,163,7, 362,398,384,385,386,387,388,466,263,249,390,373,374,380,381,382, 70,63,105,66,107,336,296,334,293,300, 168,6,4,1,2,98,327,129,358, 61,40,37,0,267,270,291,321,314,17,84,91, 13,14, 152,148,377,150,379,172,397,58,288,132,361, 234,454,50,280,10,151,9,8, 205,425]
+json.dump(IDS,open('ids.json','w'))
+def guide(I,p,r,e=1e-3):
+    b=lambda x:cv2.blur(x,(r,r));mI,mp=b(I),b(p);a=(b(I*p)-mI*mp)/(b(I*I)-mI*mI+e);c=mp-a*mI;return b(a)*I+b(c)
+def run(im):
+    x=cv2.resize(im,(512,512))[:,:,::-1].astype(np.float32)/255;x=(x-[.485,.456,.406])/[.229,.224,.225]
+    y=Z.S.run(None,{Z.n:x.transpose(2,0,1)[None].astype(np.float32)})[0][0];y=np.exp(y-y.max(0));return y/y.sum(0)
+v=[];out={}
+for k in R:
+    o=cv2.imread(f'../game/img/{k}.webp',-1);al=o[:,:,3]/255.;im=(o[:,:,:3]*al[...,None]+150*(1-al[...,None])).astype(np.uint8);H,W=im.shape[:2]
+    P=np.array(R[k])*[W,H];c=(P.min(0)+P.max(0))/2;fh=np.ptp(P[:,1]);acc=np.zeros((19,H,W),np.float32);ww=np.zeros((H,W),np.float32)
+    for s in(2.0,2.8,4.2):
+        r=fh*s/2;A=np.float32([[512/(2*r),0,256-c[0]*512/(2*r)],[0,512/(2*r),256-(c[1]-fh*.08)*512/(2*r)]])
+        y=run(cv2.warpAffine(im,A,(512,512),flags=cv2.INTER_AREA,borderValue=(150,150,150)))
+        w=np.zeros((512,512),np.float32);w[12:-12,12:-12]=1;w=cv2.GaussianBlur(w,(0,0),12)
+        for i in range(19): acc[i]+=cv2.warpAffine(y[i]*w,A,(W,H),flags=cv2.WARP_INVERSE_MAP|1)
+        ww+=cv2.warpAffine(w,A,(W,H),flags=cv2.WARP_INVERSE_MAP|1)
+    acc/=np.maximum(ww,.05)
+    hair=acc[17]+acc[18]*.0;skin=acc[[1,7,8,10,14]].sum(0);cl=acc[[15,16]].sum(0);feat=acc[[2,3,4,5,11,12,13]].sum(0)
+    yy=np.arange(H)[:,None]
+    ngoai=ww<.4;cl=np.where(ngoai&(yy>P[:,1].max()),1,cl)
+    con=np.clip(1-hair-skin-feat-cl,0,1);duoi=np.clip((yy-P[:,1].max())/(fh*.25),0,1);cl=cl+con*duoi*np.clip(1-hair,0,1);hat=con*(1-duoi)
+    if k not in('ngugia','nguoigiumo','coma','mc_f3','mc_f4','mc_f5','congchua','mc_m3'): hair=np.clip(hair+hat*(al>.4),0,1)
+    g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32)/255
+    aoS=np.median(g[(cl>.7)&(al>.8)]) if ((cl>.7)&(al>.8)).any() else 0
+    if k in('mc_f4','tangnu','mc_f3','mc_f5'):
+        t=(cv2.GaussianBlur(g,(0,0),7)<.24).astype(np.float32)*(cl>hair)*(al>.5);t=cv2.GaussianBlur(t,(0,0),4);hair=np.clip(hair+t,0,1);cl=np.clip(cl-t,0,1);print('toc',k)
+    M=[]
+    for m in(cl,skin,hair): M.append(np.clip(guide(g,np.clip(m,0,1).astype(np.float32),13),0,1))
+    M=np.dstack(M);M/=np.maximum(M.sum(2,keepdims=True),1);sm=cv2.resize((M*255).astype(np.uint8),(W//3,H//3),interpolation=cv2.INTER_AREA)
+    cv2.imwrite(f'../game/img/{k}_m.webp',sm,[cv2.IMWRITE_WEBP_QUALITY,60])
+    out[k]=[round(t*1000) for i in IDS for t in R[k][i]]
+    q=cv2.resize(np.clip(im*.4+M*150,0,255).astype(np.uint8),(170,212));cv2.putText(q,k,(3,14),0,.45,(255,255,255),1);v.append(q)
+open('../game/moc.js','w').write('window.TKM='+json.dumps(out,separators=(',',':'))+';\n')
+while len(v)%9:v.append(np.zeros((212,170,3),np.uint8))
+cv2.imwrite('n.jpg',np.vstack([np.hstack(v[i:i+9]) for i in range(0,len(v),9)]))

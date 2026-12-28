@@ -1,0 +1,6 @@
+Nguồn hình chân dung nhân vật (cập nhật 26/12/2026)
+- Máy vẽ: Pollinations, gói miễn phí (image.pollinations.ai), model SANA của NVIDIA.
+- Giấy phép model SANA: Apache 2.0 (cho phép dùng thương mại). Bộ mã hoá chữ Gemma theo điều khoản Gemma của Google.
+- Điều khoản Pollinations (đọc ngày 25/12/2026): không giữ quyền với ảnh tạo ra, không bắt ghi nguồn hay trả phí.
+- Sau khi vẽ: tách nền, chỉnh màu kiểu tranh mực nước, tạo mặt nạ (áo, da, tóc) và mốc mặt để game đổi màu tóc, da.
+- Mọi mặt mới trong img/ (trừ mc_m3 là mặt nhân vật chính giữ nguyên, quái q_*, nền bg_*, bản đồ m_*) đều làm theo cách trên.

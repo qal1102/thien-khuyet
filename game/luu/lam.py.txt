@@ -1,0 +1,71 @@
+# cắt khung, tách nền, nén
+import sys;sys.path.insert(0,'/home/claude/art')
+import net as N,glob,os,numpy as np,cv2,onnxruntime as ort
+R='/tmp/claude-tool-results/9d68c984-e9b7-5c71-bfca-21563491313e/'
+M=dict(l.split() for l in open('/home/claude/art/map.txt') if l.strip())
+out='/home/claude/game/img/';os.makedirs(out,exist_ok=True)
+sess=None
+def khung(im):
+    # ảnh nằm giữa nền #0e0e0e; ảnh 780x992 -> 665x886 tại (58,53)
+    h,w=im.shape[:2]
+    if w==600: return cv2.resize(im[52:850],(665,884),interpolation=cv2.INTER_CUBIC)
+    if w==780: return im[53:939,58:723]
+    return im[48:875,343:963]
+def bovien(im):
+    # bỏ viền đen/đỏ/trắng đều màu ở mép
+    g=im.astype(np.int16);t,b,l,r=0,im.shape[0],0,im.shape[1]
+    return im
+def tach(im):
+    global sess
+    if sess is None: sess=ort.InferenceSession('/home/claude/model/isnet.onnx',providers=['CPUExecutionProvider'])
+    x=cv2.resize(im[:,:,::-1],(1024,1024)).astype(np.float32)/255-.5
+    y=sess.run(None,{sess.get_inputs()[0].name:x.transpose(2,0,1)[None]})[0][0,0]
+    y=(y-y.min())/(y.max()-y.min()+1e-6)
+    return cv2.resize(y,(im.shape[1],im.shape[0]))
+for k,f in M.items():
+    p=out+k+'.webp'
+    if os.path.exists(p) and '-f' not in sys.argv: continue
+    im=khung(cv2.imread(glob.glob(R+'*'+f+'*')[0]))
+    if k.startswith('bg_'):
+        im=im[34:-40]  # bỏ mép và dải chữ dưới cùng, có ghi nguồn trong game
+        if k in('bg_vothanh',): im=im[40:-20,40:-30]
+        if k=='bg_tanglam': im=im[:,28:]
+        im=cv2.fastNlMeansDenoisingColored(im,None,4,4,5,11); im=cv2.resize(N.net(im),None,fx=.62,fy=.62,interpolation=cv2.INTER_AREA)
+        cv2.imwrite(p,im,[cv2.IMWRITE_WEBP_QUALITY,78])
+    else:
+        a=tach(im); a=cv2.erode(a,np.ones((3,3)),iterations=1);a=np.clip((a-.5)/.42,0,1)
+        h=im.shape[0]; cat=h-44  # cắt trên dải chữ
+        im=im[:cat];a=a[:cat]
+        fade=np.ones(cat,np.float32);
+        n2,lab,st,_=cv2.connectedComponentsWithStats((a>.3).astype(np.uint8))
+        if n2>1:
+            big=1+np.argmax(st[1:,4]);keep=np.zeros(n2,bool)
+            for i in range(1,n2): keep[i]=st[i,4]>st[big,4]*.06
+            a=a*np.where(a>.3,keep[lab],1)
+        cham=[(a[:,:4]>.4).any(),(a[:,-4:]>.4).any()]
+        ys,xs=np.where(a>.05);im=im[ys.min():,xs.min():xs.max()+1];a=a[ys.min():,xs.min():xs.max()+1]
+        pad=8;im=cv2.copyMakeBorder(im,pad,0,pad,pad,cv2.BORDER_REPLICATE);a=cv2.copyMakeBorder(a.astype(np.float32),pad,0,pad,pad,cv2.BORDER_CONSTANT,value=0)
+        o=N.net(im);a2=cv2.resize(a,(o.shape[1],o.shape[0]),interpolation=cv2.INTER_CUBIC).clip(0,1)
+        fa=np.ones(o.shape[0],np.float32);fa[-120:]=np.linspace(1,0,120)
+        ys_=a2.copy(); 
+        # viền tính trên mặt nạ chưa mờ chân
+        o,al=N.vien(o,ys_); al=al*fa[:,None]; q=90; al[:,:q+16]*=np.clip(np.arange(-16,q)/q,0,1) if cham[0] else 1; al[:,-q-16:]*=np.clip(np.arange(-16,q)/q,0,1)[::-1] if cham[1] else 1
+        o=np.dstack([o,(al*255).astype(np.uint8)]);o=cv2.resize(o,None,fx=.62,fy=.62,interpolation=cv2.INTER_AREA)
+        cv2.imwrite(p,o,[cv2.IMWRITE_WEBP_QUALITY,82])
+    print(k,im.shape,os.path.getsize(p)//1024,'KB')
+
+import json
+co=sorted(os.path.basename(x)[:-5] for x in glob.glob(out+'*.webp') if not x.endswith('_m.webp'));mat={}
+C=[cv2.CascadeClassifier('/home/claude/model/'+n) for n in('h1.xml','h2.xml')]
+for k in co:
+    if k.startswith('bg_') or k in('nguoigat',): continue
+    o=cv2.imread(out+k+'.webp',-1);H,W=o.shape[:2];a=o[:,:,3:]/255.;g=cv2.cvtColor((o[:,:,:3]*a+200*(1-a)).astype(np.uint8),cv2.COLOR_BGR2GRAY)
+    b=None
+    for c in C:
+        for nb in(4,2):
+            f=[x for x in c.detectMultiScale(g,1.05,nb,minSize=(W//6,W//6)) if x[1]+x[3]/2<H*.62]
+            if len(f): b=max(f,key=lambda x:x[2]);break
+        if b is not None:break
+    if b is not None: x,y,w,h=b;mat[k]=[round((x+w/2)/W,3),round((y+h*.54)/H,3),round(w*.40/W,3),round(h*.5/H*H/W,3)]
+print('mat',len(mat),[k for k in co if k not in mat and not k.startswith('bg_')])
+open('/home/claude/game/images.js','w').write('window.TKI='+json.dumps({'co':co,'mat':mat})+';\n');print(len(co),'hinh')

@@ -1,0 +1,39 @@
+import sys; sys.path.insert(0,'/home/claude/am')
+from khuc import *
+VM=VC+'varMetal/'; ir=vang(1.5,5200); nho=vang(.7,6500)
+def k0(d): return np.zeros((int(d*SR),2),'float32')
+def d(o,x,t,v=1,pan=0):
+    i=int(t*SR); x=x[:len(o)-i]; l,r=np.cos((pan+1)*np.pi/4)*1.414,np.sin((pan+1)*np.pi/4)*1.414; o[i:i+len(x)]+=x*np.array([l,r],'float32')*v
+def re(o,w=.25,i=ir): y=o+fftconvolve(o,i,axes=0)[:len(o)].astype('float32')*w; f=min(len(y),int(.25*SR))//2; y[-f:]*=np.linspace(1,0,f)[:,None]; return y
+def gio(a,b,dai,q=.5,dinh=.35):
+    n=int(dai*SR); t=np.arange(n)/n; x=np.random.RandomState(3).randn(n,2).astype('float32'); y=np.zeros_like(x); K=24; h=n//K+1
+    for i in range(K):
+        f=a*(b/a)**(i/K); z=sosfilt(butter(2,[f*(1-q/2),f*(1+q/2)],'band',output='sos',fs=SR),x,axis=0); w=np.interp(np.arange(n),[(i-1)*h,i*h,(i+1)*h],[0,1,0])[:,None]; y+=(z*w).astype('float32')
+    e=np.where(t<dinh,(t/dinh)**2,((1-t)/(1-dinh))**1.6)[:,None]; y*=e.astype('float32'); return y/np.abs(y).max()
+def n(dan,s,dd,v=1,**k): return B[dan].not_(midi(s),dd,v,**k)
+cl=N(doc(VC+'varWood/claves_mp.wav')); tr1=N(doc(VM+'triangle/1/triangle1_hit_pp.wav')); cym=N(doc(VM+'Cymbals/susp/susp_hit_metal_2_mf.wav')); cyr=N(doc(VM+'Cymbals/susp/susp_hit_softmall_roll2_cresc.wav')); fc=N(doc(VM+'various/Fing_Cymb.wav')); bt=N(doc(VM+'various/bell_tree_scrape1.wav'))
+S={}
+o=k0(.22); d(o,loc(cl,2600),0,.5); d(o,n('tranh','D5',.05,.25,rel=.12),0); S['tich']=re(o,.08,nho)
+o=k0(.9); d(o,gio(900,5200,.26,.7,.6),0,.55); d(o,loc(cym[:int(.7*SR)],2500,'high'),.16,.4); d(o,tr1[:int(.5*SR)],.16,.14,.2); S['chem']=re(o,.15,nho)
+o=k0(1.1); d(o,loc(gio(220,900,.95,1.1,.3),1800),0,.8); d(o,tay[0],.03,.3); S['lua']=re(o,.2)
+o=k0(1.8); d(o,gio(3000,500,.35,1,.1),0,.6); d(o,tro[0],.02,.95); d(o,tro[1],.13,.4); d(o,loc(gong,900),.02,1.2); S['set']=re(o,.4)
+o=k0(.5); d(o,loc(tay[1],2200),0,.85); d(o,khm[0],.0,.35); S['trung']=re(o,.12,nho)
+o=k0(1.2); d(o,tro[0],0,.95); d(o,kh[0],.0,.4); d(o,loc(cym,3000)[:int(.8*SR)],0,.2); S['nang']=re(o,.25)
+o=k0(2.2); d(o,tro[2],0,.95); d(o,tro[0],.07,.6); d(o,N(gongf),0,.45); S['no']=re(o,.35)
+o=k0(2.4)
+for i,s in enumerate('D4 E4 F#4 A4 B4 D5 E5 F#5 A5'.split()): d(o,n('tranhf',s,1.1,.5,rel=.9),i*.055,1,-.3+i*.07)
+d(o,n('tranhf','D3',1.4,.5,rel=.8),0); d(o,fc[:int(1.6*SR)],.5,.18); S['thang']=re(o,.4)
+o=k0(3.4); d(o,cyr[:int(1.0*SR)],0,.3); d(o,tro[0],.95,.7); d(o,N(gong),.95,.6)
+for i,s in enumerate('D4 A4 D5 F#5 A5 D6'.split()): d(o,n('tranhf',s,1.5,.42,rel=1),.95+i*.07,1,-.3+i*.1)
+for s in ('D4','F#4','A4'): d(o,n('day',s,1.6,.24,at=.2,rel=.9),.9)
+S['len']=re(o,.45)
+o=k0(2.4); d(o,bt[:int(1.8*SR)],0,.3); 
+for i,s in enumerate('B4 F#5 B5'.split()): d(o,n('harp',s,1.6,.4,rel=.7),.12+i*.11,1,.2-.2*i)
+S['hiem']=re(o,.5)
+o=k0(.7); d(o,fc[:int(.5*SR)],0,.4); d(o,tr1[:int(.4*SR)],.07,.3,.2); d(o,fc[:int(.5*SR)],.14,.25,-.2); S['xu']=re(o,.12,nho)
+o=k0(3.2); d(o,loc(N(gong),700),0,.8); d(o,n('cel','E2',1.6,.45,at=.25,rel=1.1),0); d(o,n('nhi','B4',.7,.3,at=.08,rel=.2),.15); d(o,n('nhi','A4',1.2,.3,at=.05,rel=.9,glide=71,vib=.15),.9); S['hong']=re(o,.5)
+muc={'tich':.22,'xu':.4,'lua':.45,'trung':.6,'hiem':.5,'thang':.62,'hong':.6}
+ds=[];t=.1;A=[k0(.1)]
+for k,x in S.items():
+    x=x/np.abs(x).max()*muc.get(k,.8); ds.append((k,round(t,3),round(len(x)/SR,3))); A+= [x,k0(.16)]; t+=len(x)/SR+.16
+y=np.concatenate(A); ghi(y,'tieng',96); print({k:[a,b] for k,a,b in ds}, round(len(y)/SR,1), os.path.getsize('/home/claude/am/tieng.mp3')//1024,'KB')

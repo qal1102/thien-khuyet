@@ -1,0 +1,10 @@
+import re
+nan=open('nan.js').read()
+a=nan.index("  let nanM = null");b=nan.index("  function veNan(")
+top=nan[:a];rest=nan[b:]
+rest=rest.replace("dayMat(m.gt, m.anh, 'nanAnh')","dayMat(m.gt, m.anh, 'nanAnh')").replace("F.dung(im, mk, m.anh, m.dm, nhanh ? .6 : 1)","dung(im, mk, m.anh, m.dm, nhanh ? .6 : 1)")
+rest=re.sub(r'data-a="(nan\w+|\' \+ lenh \+ \'):',r'data-a="\1|',rest);rest=rest.replace("""data-a="nanMau|' + k + ':' + (c || '') + '\"""","""data-a="nanMau|' + k + '|' + (c || '') + '\"""")
+bui=open('bui.js').read().replace("S && S.L ? S.L.mat : 10","S && S.L ? S.L.r * 2 : 8").replace("(S && !S.opt.dong)","(S && !S.opt.dong)")
+u=open('ui_a.js').read().replace('@@BUI@@',bui)+open('ui_b.js').read()+open('ui_d.js').read()+open('ui_c.js').read().replace('@@NAN@@',top).replace('@@NAN2@@',rest)
+u=u.replace("  const giam = matchMedia('(prefers-reduced-motion: reduce)');\n","",1)
+open('ui.js','w').write(u);print(len(u),re.findall(r'data-a="nan[^"]{0,30}',u)[:12])

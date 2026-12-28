@@ -1,0 +1,15 @@
+from lam import *
+for a in [('2lduhx-8e1a321d','sonmon',1.08),('q3oz18-6e2c8459','rung',1.15),('8iq6g9-ddd2dd15','lang',1.1),('34d0zf-99401af3','tua',1.15),('kqlbj2-62eb3004','thanh',1.1),('64b6v0-838d42aa','loi2',1.1),('ew46x3-d984f56b','pho',1.1),('py5zqu-a5ed0eff','vt1',1.5),('h59ixs-cffe407b','vt2',1.35),('zg98qy-5a28a64b','vt3',1.3),('2f75qr-ae64d5b5','tra',1.35),('i7jz4b-d0b44f17','tien',1.0),('0p3vfa-4fa0bb9c','dien',1.2)]: nen(a[0],a[1],a[2],1.05)
+im=mo('jzxd7q-55035d9c'); im.crop((187,26,814,966)).save('/tmp/nui.png')
+from lam import *
+for f,t,s in [('baqr85-237c63e6','y_kinhnhan',1.75),('h57r39-e502ec59','y_xamau',1.35),('gs9xah-1094aa99','y_phat',1.3),('so2roi-5517f026','y_cunhan',1.75),('0hjpds-834a2c68','y_huyethau',1.1),('w17tlm-09461366','y_long',1.6)]: cat(f,t,s)
+nui=Image.open('/tmp/nui.png')
+from lam import *
+nen('rxnpok-a6a131dd','dong',1.35,1.05); nen('pmy89i-644c5301','co',1.1,1.0); nen('55z70k-e855b1a7','chien',1.05,1.0)
+im=Image.open('/tmp/nui.png'); w,h=im.size; a=cv2.cvtColor(np.asarray(im.crop((2,2,w-2,h-46)).convert('RGB')),cv2.COLOR_RGB2BGR); a=cv2.resize(a,(720,int(a.shape[0]*720/a.shape[1])),interpolation=cv2.INTER_CUBIC); Image.fromarray(cv2.cvtColor(a,cv2.COLOR_BGR2RGB)).save(OUT+'bg_nui.webp',quality=74,method=6)
+from lam import *
+for f,t,s in [('mqp2ok-ecb1c225','y_den',1.35),('807pex-063aa9fb','y_kinh',1.4),('3110oh-8d8c1bff','y_tuong',1.8),('836a22-1ea0af58','y_bang',1.4),('vr7029-997a62a4','y_trung',1.6),('7yzsr0-37f30448','y_hi',1.1),('k5lr5r-fb16b7dd','y_tinh',1.35)]: cat(f,t,s)
+nen('t5uo4y-3524a9ec','tuyet',1.05,1.0)
+from lam import *
+cat('2trb5o-659a922e','y_nhan',2.1)
+cat('kjpygy-daddc48e','y_ngu',1.7); cat('mg4kgh-66025fe3','y_ho',1.3)

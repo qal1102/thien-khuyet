@@ -1,0 +1,1430 @@
+{
+ "ghichu": "Sinh ra từ kịch bản. Sửa câu lệnh thì sửa ở đây, file .md cùng tên lô chỉ để đọc.",
+ "mau": [
+  {
+   "khoa": "mau_canh",
+   "kho": "2:3",
+   "dung": "Hình mẫu cho mọi cảnh (lô A tới G)",
+   "prompt": "A narrow stone path climbs from the lower left toward a small mountain pavilion with one lit lantern; behind it, layer after layer of peaks sink into mist, and high in the evening sky runs one long thin crack with faint light behind it. A lone traveller in a plain robe walks up, seen from behind, small. Deep teal shadows, one warm lantern, a last line of copper at the horizon.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+  },
+  {
+   "khoa": "mau_quai",
+   "kho": "2:3",
+   "dung": "Hình mẫu cho yêu thú (lô H)",
+   "prompt": "A demon wolf the size of a horse in a low hunting stance, facing left, fur turning to black smoke along the spine, pale burning eyes. This picture sets how fur, scales, edge light and dark values are painted for the whole bestiary.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+  },
+  {
+   "khoa": "mau_nguoi",
+   "kho": "4:5",
+   "dung": "Hình mẫu cho chân dung (lô M)",
+   "prompt": "A 28-year-old wandering doctor, freckles, tired kind eyes, brown robe with sleeves tied up by a white cord. This picture sets how skin, eyes, hair and cloth are painted for all portraits.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+  },
+  {
+   "khoa": "mau_vat",
+   "kho": "1:1",
+   "dung": "Hình mẫu cho vật phẩm (lô K)",
+   "prompt": "A small three-legged bronze alchemy cauldron with a wisp of smoke, seen slightly from above. This picture sets material, edge light and level of detail for all items.\n\nOne single object centred on a transparent background, square 1:1, no cast shadow, painterly digital gouache with visible brushwork, light from the upper left, strong silhouette. No text, no logo, no watermark."
+  },
+  {
+   "khoa": "mau_moc",
+   "kho": "1:1",
+   "dung": "Hình mẫu cho mốc bản đồ và người đi đường (lô I, L)",
+   "prompt": "A two-storey wooden inn with red lanterns, seen from a raised three-quarter angle, standing on a small patch of ground. Simple shapes that stay readable at 60 pixels wide.\n\nOne single object centred on a transparent background, square 1:1, no cast shadow, painterly digital gouache with visible brushwork, light from the upper left, strong silhouette. No text, no logo, no watermark."
+  }
+ ],
+ "lo": [
+  {
+   "ma": "A",
+   "ten": "Tranh mở quyển còn thiếu",
+   "uutien": 1,
+   "cachlam": "nen",
+   "noi": "Tự hiện, không phải sửa code: machui.js lấy bg_q_<tranh> ngay khi khoá có trong images.js.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_q_nhapma",
+     "vi": "Quyển 7: Cố Trường Phong nhập ma, một bàn tay khổng lồ thò xuống từ trời xoa đầu hắn",
+     "y": "Người bạn cũ sa ngã, mà thứ làm hắn sa ngã lại dịu dàng như người cha.",
+     "prompt": "Low wide shot from ground level across a field of grey ash. In the middle distance a swordsman in torn black robes kneels, head bowed, seen from the side so the face is hidden by falling hair. Out of the storm clouds above comes one colossal pale hand, as large as a hill, resting on his head with the tenderness of a parent. The only light falls from the gap in the clouds around the wrist. Embers drift upward. Ink black, bone white, one dull crimson accent on the sash.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_vantoc",
+     "vi": "Quyển 8: chiến trường Vạn Tộc, hai đạo quân đối mặt trên hai linh mạch phát sáng",
+     "y": "Hai đội quân sắp giết nhau vì thứ nằm ngay dưới chân họ.",
+     "prompt": "High aerial shot over a snowy northern plain at first light. Two armies form dark crescents on the left and right edges: human cultivators under long straight banners, beast clans under bone totems with the faint shape of a nine-tailed fox in the mist behind them. Between them the empty snow is split by two glowing blue veins of light that twist together like roots. Nobody is moving yet. Cold blue, steel grey, a thin line of peach at the horizon.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_tiendinh",
+     "vi": "Quyển 10: cửa nam Tiên Thành, mười vạn thiên binh dưới một lá cờ",
+     "y": "Đẹp và ngay ngắn tới mức đáng sợ.",
+     "prompt": "Perfectly symmetrical one-point perspective, camera low on the marble road. A gate of white jade stands above the clouds. On both sides ten thousand celestial soldiers in identical armour stand in rows that shrink to a point; every helmet is the same and every visor is empty and dark. One enormous golden banner hangs over the gate, torn at the lower corner, the only thing out of order. Flat holy light with almost no shadow, white and pale gold.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_vantienhoi",
+     "vi": "Quyển 11: tiệc Vạn Tiên Hội, đèn đốt bằng mỡ người phi thăng",
+     "y": "Bữa tiệc lộng lẫy, nhìn kỹ đèn mới thấy lạnh gáy.",
+     "prompt": "Eye-level shot down the length of a vast banquet hall at night, as if standing behind the last empty chair. Golden seats, all empty, wine still rippling in one tipped cup in the foreground. Hundreds of oil lamps float overhead; only in the two or three nearest flames can one make out the faint shape of a sleeping face. Warm amber light above, deep bottle green in the shadows below. Beautiful first, wrong on the second look.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_mocu",
+     "vi": "Quyển 13: nấm mộ có khắc tên mình, quan tài mở hé",
+     "y": "Có người đã nằm trong mộ của ngươi từ trước.",
+     "prompt": "Eye-level shot on a misty hill in late autumn. A stone coffin in the foreground lies half open, and what leaks out of it is soft daylight, as if a sky were inside. Behind it a weathered, completely blank tombstone with an old straw broom leaning against it. The ground around the grave has been swept clean while leaves lie thick everywhere else. One bare tree leans in from the right edge. Muted brown and grey, the only bright colour is the pale blue light from the coffin.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_conroi",
+     "vi": "Quyển 14: sân khấu rối trống, dây rối vươn lên tới tận mây",
+     "y": "Cả thiên hạ có dây, chỉ một sợi đã đứt.",
+     "prompt": "Low angle from the edge of a ruined open-air puppet stage at dusk, looking up. Hundreds of thin red strings rise from slumped wooden puppets straight into the clouds until they vanish. In the centre stands an empty throne. One single string, ivory instead of red, has been cut and curls loose in the wind close to the camera, in sharp focus. Dusty violet sky, last orange light on the stage boards.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_hentramnam",
+     "vi": "Quyển 15: trận hẹn trăm năm, hai vết giày trên tuyết trước thiên cung",
+     "y": "Phút lặng trước trận đánh mà hai bên đợi một trăm năm.",
+     "prompt": "Wide shot of a circular stone platform under fresh snow, with a heavenly palace small and hazy far behind. Two single lines of footprints come from opposite sides and stop five paces apart. One sword is planted in the snow between them, its red tassel lifted by the wind. At the bottom edge, far below the platform, a tiny bun stall gives off warm steam, the only warm colour in the frame. No people visible. Still air, white and slate blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_thiende",
+     "vi": "Quyển 16: Thiên Đế ngồi trên tám cái xác, ôm một cái bát",
+     "y": "Kẻ đứng đầu trời hoá ra là kẻ đói nhất.",
+     "prompt": "Extreme low angle. A gigantic swollen figure in imperial robes sits on a throne made of eight kneeling sky lords turned to grey stone. Backlight hides the face completely; only the crown and heavy hands are readable. The hands hold one small, cracked, empty rice bowl with great care. Behind hang eight broken skies like strips of torn silk, each a different faded blue. Gold leaf, stone grey. Monumental, and pitiful.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_ngoaichuong",
+     "vi": "Quyển 17: bên ngoài bầu trời là hàng rào trại nuôi, dãy chuồng số",
+     "y": "Bầu trời chỉ là hàng rào, thế giới là một cái chuồng có số.",
+     "prompt": "View from outside the sky. A rough wooden stock fence runs from the left foreground to infinity under a black void. Behind it, on endless shelves, small glowing worlds sit inside plain wooden cages like lanterns, each with a blank wooden tag. Between the rows walks a clerk in dull robes with a smooth blank face under a wide hat, writing in a huge ledger, seen small so the scale is crushing. Light comes only from the caged worlds: teal, honey, rose.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_baihoccuoi",
+     "vi": "Quyển 18: lão quét sân cầm kiếm đứng chắn cổng núi",
+     "y": "Người thầy hiền nhất đứng chắn đường, vì thương.",
+     "prompt": "Frontal shot up a flight of swept stone steps at sunrise. An old sweeper in patched grey robes stands alone in the mountain gate, back straight, holding a plain sword low at his side. His broom lies carefully set down on the step behind him. Golden ginkgo leaves fall, none on the steps. The sun rises directly behind the gate so his face is in soft shade but his white hair glows. Warm gold and stone grey, heavy with farewell.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_chutrai",
+     "vi": "Quyển 19: cánh đồng, một bếp lửa, một người ngồi ăn gà nướng",
+     "y": "Kẻ nuôi cả thiên hạ trông y như một bác nông dân.",
+     "prompt": "Night, an ordinary flat field outside of all worlds. A giant but plainly dressed farmer sits on a small stool by a campfire, seen from behind and slightly to the side, eating roast chicken, muddy boots stretched toward the fire. Far behind him thousands of tiny caged lights spread across the dark field like fireflies. The camera stands low in the grass, as if a mouse were watching. Orange firelight, deep blue night. Quiet, ordinary, terrible.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_q_vinhhang",
+     "vi": "Quyển 20: cánh cửa mở ra khoảng trời lành lặn",
+     "y": "Lần đầu tiên nhìn thấy một bầu trời lành.",
+     "prompt": "Wide shot on a grassy cliff in bright wind. A simple wooden door stands open in its frame with no house around it. Through the door is a clear, whole, morning-blue sky; around the door the sky is dusty and has a long thin crack across it. One pair of worn cloth shoes sits neatly at the threshold. Grass bends toward the door. Fresh green, clean blue inside, faded ochre outside. Hopeful and lonely.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "B",
+   "ten": "Tám kỳ quan",
+   "uutien": 1,
+   "cachlam": "nen",
+   "noi": "Tám kỳ quan KQ trong vatthe.js hiện dùng nền chung. Gắn bg: \"kq_<số>\" cho cảnh của từng kỳ quan (thứ tự 0 tới 7 đúng như mảng KQ).",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_kq_0",
+     "vi": "Long Cốt Đảo",
+     "y": "Cả hòn đảo là một bộ xương rồng, và vẫn có người ở.",
+     "prompt": "Wide shot from a small boat's height. An island that is the bleached skeleton of a colossal dragon, the skull half sunk on the left, ribs arching over the bay like a cathedral. Fishing huts with lit windows are wedged between the vertebrae, nets hang from rib to rib. Waves break through the bones. Pale morning, sea green and bone white, thin gold on the windows.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_1",
+     "vi": "Vườn Vạn Độc",
+     "y": "Càng đẹp càng chết người.",
+     "prompt": "Close, low shot along a garden path of black soil at night. Luminous flowers in coral, cyan and violet bloom out of half-buried mossy skeletons, one blossom growing through an old helmet in the foreground. Green pollen floats in a beam of moonlight. The path ahead is perfectly clear of petals, an invitation. Dark edges, jewel colours in the middle.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_2",
+     "vi": "Gốc Kiến Mộc",
+     "y": "Cây to đến mức nhìn không ra là cây.",
+     "prompt": "Vertical scale shot. The bark of a world tree fills the frame like a cliff; clouds wrap around it at half height and the crown is never visible. A narrow stairway is carved into the bark, and one tiny figure with a lantern climbs it, seen from behind. Roots in the foreground are as high as houses with a small village sheltering between two of them. Deep green, wet brown, silver mist.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_3",
+     "vi": "Chiến Trường Vạn Năm",
+     "y": "Lính chết vạn năm, đêm nào cũng đánh lại trận cũ.",
+     "prompt": "Eye-level shot inside a forest of broken spears and torn flags at night. Two armies of translucent soldiers rise from the ground on either side, their armour from different dynasties, all looking at each other and none at the viewer. In the foreground one ghost helps another to his feet although they wear different colours. Pale blue ghost light against black iron, low ground fog.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_4",
+     "vi": "Thành Dưới Cát",
+     "y": "Chợ đông vui, chỉ thiếu mỗi cái bóng.",
+     "prompt": "High three-quarter view into a desert city being uncovered by sliding sand. Lanterns are lit, stalls are open, the market street is full of people in bright scarves; strong side light makes long shadows from every pole, awning and jar, but the people cast no shadow at all. Sand still pours off the roofs like water. Copper, saffron, dark turquoise tiles.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_5",
+     "vi": "Thang Lên Trời",
+     "y": "Chín nghìn bậc, không có tay vịn.",
+     "prompt": "Shot from the foot of a bare mountain, looking up along worn stone steps that climb until they turn into a thread and enter bright cloud. One tiny traveller rests halfway, seen from behind, pack beside him. In the foreground dozens of abandoned walking sticks are stuck in the ground. Strong wind, clear light. Chalk white, cool blue, dry grass.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_6",
+     "vi": "Quan Tài Huyền Băng",
+     "y": "Người nằm trong băng vẫn đang mở mắt nhìn.",
+     "prompt": "Quiet, straight-on shot inside a frozen cavern. A coffin of clear blue ice stands upright in the centre. Inside, a robed figure can be seen through frost, hands folded, eyes open and calm. One area of the ice at face height has been wiped clean by a hand, recently. Light glows from within the ice and fades toward black stone. Glacier blue, black, a trace of warm skin tone.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kq_7",
+     "vi": "Kiếp Lôi Mộc",
+     "y": "Cây bị sét đánh vạn lần mà không chịu đổ.",
+     "prompt": "Wide shot of a barren hill at dusk. A charred giant tree stands alone while one enormous bolt strikes its crown; the lightning continues down through the trunk as glowing veins and spreads into the roots under the soil. On one lowest branch there is a single new green leaf, in sharp focus. Storm violet, charcoal, white-hot light, one touch of green.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "C",
+   "ten": "Tranh mở mười ba bàn tay vàng",
+   "uutien": 1,
+   "cachlam": "nen",
+   "noi": "Mỗi kịch bản trong kichban.js (KB) có cảnh mở (mo). Gắn bg: \"kb_<mã>\" cho cảnh mở và cảnh kết.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_kb_hethong",
+     "vi": "Hệ thống ràng buộc",
+     "y": "Vừa choáng váng vừa buồn cười: trời giao cho ngươi một ông chủ lắm lời.",
+     "prompt": "Medium-wide shot on temple steps after a fall. A young disciple in plain robes sits rubbing the back of the head, seen from behind over the shoulder. In front floats a translucent jade tablet covered with glowing dots and strokes that are not real writing; its light is playful, throwing small bright reflections on wet stone. A dropped broom and a spilled basket of radishes tell how the fall happened. Early morning grey with one cheerful icy blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_trungsinh",
+     "vi": "Đại Đế trọng sinh",
+     "y": "Kiếp trước chết vì ba người thân nhất.",
+     "prompt": "Macro shot of a plain cup of tea held in a pair of young hands on a rough wooden table. The surface of the tea reflects another place: a snowy throne hall, an emperor seen from behind, and three different hands gripping the hilt of the same sword at his back. No blood. The room around the cup is warm and poor; the reflection is cold and grand. Very shallow depth of field. Honey brown against winter blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_phevat",
+     "vi": "Bị từ hôn",
+     "y": "Cả sân cười, ngươi đứng một mình giữa vòng tròn trống.",
+     "prompt": "High angle over a crowded clan courtyard at noon. People stand in a ring, laughing faces kept soft and out of focus. In the wide empty circle stands one young person in washed-out clothes, seen from behind, fists closed. In the near foreground, sharp: a table with a marriage contract torn in two and a brush still wet with ink. Harsh white light, festival red decorations that now look cruel.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_laogia",
+     "vi": "Lão gia gia trong nhẫn",
+     "y": "Ông thầy cả đời ngươi nằm trong hũ gạo.",
+     "prompt": "Close still life in a night kitchen lit by one oil lamp. An old bronze ring lies half buried in a clay rice jar. Smoke rises from it and takes the shape of a small old man with long eyebrows, sitting cross-legged in the air, looking offended about where he has been kept. Rice grains stick to the ring. Warm lamplight, soft brown shadows, the ghost in pale smoky green. Funny and kind.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_thonphe",
+     "vi": "Thôn Thiên Ma Thể",
+     "y": "Cái bóng đói hơn chủ của nó.",
+     "prompt": "Side-lit night scene against a plaster wall. A thin young figure sits hunched over an empty bowl, seen from behind. The lamp on the floor throws the shadow up the wall, and the shadow has the shape of an immense open mouth that fills the frame. Everything near the shadow bends toward it: smoke, dust, the lamp flame. Black, aubergine, a small yellow flame.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_khivan",
+     "vi": "Khí vận chi tử",
+     "y": "Vận may ghé người này thì tránh người kia.",
+     "prompt": "Vertical composition inside a deep ravine. On the left a young figure climbs out of a big soft haystack at the bottom, seen from behind, straw in the hair, a glint of treasure right beside the hand; golden light falls only there. On the right, in the shade, a second person with the same clothes limps away with a broken walking stick. The line between light and shade cuts the picture in two. Gold against slate.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_binhnho",
+     "vi": "Chiếc bình nhỏ",
+     "y": "Một giọt, một đêm, một trăm năm tuổi thuốc.",
+     "prompt": "Macro shot on a moonlit windowsill. A tiny bottle of deep green glass, no taller than a thumb, tilts by itself and lets fall one glowing drop. Below it a dry herb in a cracked pot is bursting into leaf and flower at the point where the drop will land. The dark garden outside is asleep. Moon silver, bottle green, one bead of warm light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_mophong",
+     "vi": "Cây bút viết trước đời mình",
+     "y": "Đời ngươi đã được viết trước, mực còn ướt.",
+     "prompt": "Low angle along a long scroll that unrolls from a dark desk toward the viewer. An old brush writes by itself. The ink strokes become tiny people: a child running, a duel, a wedding, a funeral, all in black ink on ivory paper, getting older as they come nearer. At the front edge the paper is still blank and one wet drop of ink is about to fall. One candle. Ivory, ink black, a small orange flame.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_xuyenthu",
+     "vi": "Vào vai phản diện",
+     "y": "Bước ra từ lề sách, vào đúng vai kẻ sẽ chết ở chương sau.",
+     "prompt": "Epic wide shot. A giant open book stands upright like a mountain range; its pages are a painted landscape of sects, rivers and roads, the lines of writing turning into flocks of birds so that no letter can be read. A small figure in a villain's rich dark robe steps out of the page margin onto the ground, seen from behind, looking up at the page that is about to turn. Parchment, lapis blue, wine red.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_quydi",
+     "vi": "Kẻ tỉnh ở hai cõi",
+     "y": "Không biết bên nào mới là mơ.",
+     "prompt": "One symmetrical image split down the middle, and one single bed runs across both halves. Left half: a white modern hospital room, flat light, a drip stand, a curtain. Right half: a straw bed in an old hut, moonlight, a hanging talisman in place of the drip. The blanket changes from cotton to straw exactly on the line. The shape under the blanket is the same person, face turned away. Clinical white against night blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_caudao",
+     "vi": "Kẻ sống lâu",
+     "y": "Sống lâu nghĩa là tiễn hết mọi người.",
+     "prompt": "Wide courtyard shot where the seasons change across the picture: spring blossom on the left, summer green, autumn gold, snow on the right. Thirty old gravestones, all blank, stand in tidy rows. One person in simple clothes sweeps leaves, seen from behind, looking exactly as young as the sapling next to the broom while the trees around have grown old. Gentle light, no drama. Calm and very lonely.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_diemdanh",
+     "vi": "Điểm danh khắp thiên hạ",
+     "y": "Tới đúng chỗ, ký tên, nhận quà.",
+     "prompt": "Low close shot at the foot of an ancient tree. The bark is covered with countless small carved marks that glow faintly, none of them readable. In a hollow at hand height rests a warm round pill on a leaf, like a gift left for someone. A thin open notebook lies on the roots with one fresh red thumbprint. Morning sun through the leaves. Moss green, amber, a dot of red.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kb_nghichdong",
+     "vi": "Trọng sinh về kiếp trước",
+     "y": "Cả thiên hạ đi xuôi, một mình ngươi đi ngược.",
+     "prompt": "Long shot down the axis of an ancient bridge in mist. Faint silhouettes walk away from the viewer; one solid hooded figure walks against them toward the viewer, face lost in the shade of the hood. Behind this figure the lanterns light up again one by one. Under the arch the river flows uphill. Blue-grey mist, warm lantern line, deep black water.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "D",
+   "ten": "Cảnh của mười tán tu",
+   "uutien": 2,
+   "cachlam": "nen",
+   "noi": "langkhach.js, hằng NEN: đổi thành khoá lk_<mã>.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_lk_tron",
+     "vi": "Người trốn kiệu hoa",
+     "y": "Trốn cưới mà vẫn ngồi trên mái xem đám cưới của mình.",
+     "prompt": "Shot from the roof ridge of an abandoned shrine in late afternoon, looking down. On the road below passes a bridal procession with a red sedan chair, small and noisy. In the foreground on the mossy tiles: three half-eaten pears, a pair of embroidered wedding shoes kicked off, a red ribbon caught on the roof ornament. No person visible, somebody just moved out of frame. Honey light, tile grey, wedding red.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_kiem",
+     "vi": "Kiếm khách kiếm gãy",
+     "y": "Nửa thanh kiếm cắm giữa cầu, không ai dám nhổ.",
+     "prompt": "Frontal shot of a narrow stone bridge in thick mist. Half of a broken sword blade is planted in the exact middle, and the stone around it is polished by years of people walking around it. Far below, a river can only be guessed. A strip of indigo cloth is tied to the blade. Grey on grey, one line of steel light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_dan",
+     "vi": "Người ôm đàn không dây",
+     "y": "Đàn không dây mà cả góc chợ im.",
+     "prompt": "Eye-level shot at a small market corner at dusk while the stalls close. On a straw mat lies a long guqin without a single string, a bowl with three coins next to it. Around the mat a ring of stools has been left turned toward it. A paper lantern has just been lit and moths hang motionless in the light. Soft plum sky, lantern orange.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_san",
+     "vi": "Thợ săn tiền thưởng",
+     "y": "Tường dán lệnh truy nã dày như vảy cá.",
+     "prompt": "Close shot of a tavern wall covered with overlapping yellowed wanted posters, all portraits left as empty outlines, no writing. A curved saber is stuck through one of them, still trembling. On the table below: a purse, a half-empty wine cup, a pair of leather bracers. Low amber light from the right, smoke. Ochre, dark wood, a wet red wax seal without marks.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_thuoc",
+     "vi": "Thầy lang bị đuổi",
+     "y": "Không có y quán thì mượn tạm gốc cây.",
+     "prompt": "Bright morning wide shot. A huge old tree stands beside rice fields and serves as a clinic: rows of small medicine drawers hang from its branches on ropes, strips of clean cloth dry in the wind, a pot simmers on three stones. A long line of baskets, hats and walking sticks holds places in the queue along the path. Fresh green, straw yellow, white steam. Poor but cheerful.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_bac",
+     "vi": "Con bạc thua mất tên",
+     "y": "Ở đây người ta đặt cược cả tên mình.",
+     "prompt": "Shot from table height in a smoky gambling den. In the foreground three bone dice stand balanced impossibly on their corners. Behind them a small locked box and a heap of blank wooden name tags. In the depth a staircase goes up into darkness and one pair of eyes-high lanterns glows violet. Players are only hands and sleeves at the edges. Dark violet, brass, bone white.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_thanh",
+     "vi": "Người tự xưng truyền nhân",
+     "y": "Cung điện sập rồi, bậc thềm vẫn sạch bong.",
+     "prompt": "Looking up a mountain stairway toward the overgrown ruins of a grand palace. Trees grow through the roof and vines hang from the gate, yet all three hundred steps are swept perfectly clean. At the top a broom leans against a broken pillar and a mended banner without any sign flies bravely. Clear morning, green shade, a proud beam of sun on the banner.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_ho",
+     "vi": "Kẻ giấu tai dưới nón",
+     "y": "Đêm nào cũng có ai để quả trước cửa.",
+     "prompt": "Low shot at the height of a doorstep under moonlight. Three wild fruits lie in a neat row on the stone. Beside them a round straw hat with two carefully mended holes on top. At the right edge a fox shadow is leaving along the wall, no fox visible. The door is slightly open, warm light falls out in a thin line. Silver blue, persimmon orange.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_ve",
+     "vi": "Hoạ sĩ vẽ người sắp chết",
+     "y": "Bốn bức tường là một bức tranh chưa bao giờ xong.",
+     "prompt": "Interior of a painter's room, wide angle. All four walls are one continuous living mural of markets, bridges and rain, and at the corners the painted rain drips onto the real floor. In the centre stands an easel with a self portrait whose face is still an empty oval. Brushes everywhere, cold tea. North light from a paper window. Ink grey, washed blue, small islands of colour in the mural.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_lk_quantai",
+     "vi": "Người kéo quan tài",
+     "y": "Đi cả nghìn dặm chỉ để người ấy được nhìn thấy biển.",
+     "prompt": "Wide shot of a sea cliff at dawn. A fresh earth grave with a plain stone faces the ocean. Beside it lie a thick coiled rope worn thin in the middle and one broken cart wheel; deep drag marks lead back inland out of the frame. The first sun touches the stone. Pink, sand, deep blue water. Peaceful, the end of a long labour.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "E",
+   "ten": "Mười kiếp nạn",
+   "uutien": 2,
+   "cachlam": "nen",
+   "noi": "kiepnan.js: cảnh mở của từng nạn, khoá kn_<mã>.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_kn_hoaibich",
+     "vi": "Mang báu bị nhòm ngó",
+     "y": "Món báu còn chưa kịp ấm tay, ngoài cửa đã đủ mặt.",
+     "prompt": "Interior of a cheap inn room at night, camera at bed height. Something under the blanket glows gold through the cloth. Every paper window and door panel shows silhouettes standing silently side by side outside, hats and blades readable, none moving. One foot shadow is already under the door. Gold glow in the centre, cold blue all around.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_thientai",
+     "vi": "Thiên tài bị ghen ghét",
+     "y": "Đứng trong ánh sáng là đứng một mình.",
+     "prompt": "High angle on a round sword platform. One figure stands in a single beam of sun, seen from above and behind. All around in the shade stand fellow disciples in the same uniform, bowing politely, while every hand rests on a sword hilt. Strong graphic contrast between the white circle and the dark ring.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_phanboi",
+     "vi": "Bạn phản bội",
+     "y": "Rượu còn ấm, người đã đi.",
+     "prompt": "Still life on a stone table in a mountain pavilion at evening. Two wine cups: one empty and set upside down, one tipped over with dark liquid spreading and eating into the stone. Beyond the railing the hem of a familiar travelling cloak disappears down the stairs. Two old carved tally marks on the table edge show how often they sat here. Rust red dusk, cold stone.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_nocu",
+     "vi": "Con của người đã bị giết",
+     "y": "Món nợ cũ lớn lên, tự tìm tới cửa.",
+     "prompt": "Long shot through an open gate in heavy rain. Far outside stands a slender young adult in white mourning clothes, still as a post, holding in both arms a sword too long and too old for them. The viewer looks from the dry warm inside, past a table set for dinner. The face is too far to read. White figure, blue rain, warm foreground edge.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_dandoc",
+     "vi": "Đan độc phát tác",
+     "y": "Bao nhiêu viên thuốc đã nuốt, giờ đòi lại.",
+     "prompt": "Meditation cave, camera behind an empty prayer mat. Hundreds of empty pill bottles lie in drifts along the walls. From all sides black vein-like cracks crawl over the stone toward the mat and stop a finger's width before it. One oil lamp burns with a green flame. Sick jade, black, dull porcelain white.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_lodat",
+     "vi": "Lở núi",
+     "y": "Trời không ghét ngươi, trời chỉ không để ý.",
+     "prompt": "Dynamic low angle on a forest path. The mountainside above is coming down: boulders, whole trees and a small shrine hang in the air at the frozen instant before impact. Birds flee past the camera. A single dropped bamboo hat lies on the path. Dusty shafts of slanted light, ochre and dark pine.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_giamao",
+     "vi": "Kẻ giả mạo",
+     "y": "Có một ngươi khác, và nó đang cười.",
+     "prompt": "Hall of standing bronze mirrors in dim light. In every mirror the same robed figure is reflected from behind. In exactly one mirror, off centre, the figure has turned its head; the face stays in shadow, only the edge of a smile is visible. The floor is wet and doubles everything. Bronze, moss green, black.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_doatxa",
+     "vi": "Bị đoạt xá",
+     "y": "Ông lão tốt bụng, chỉ có cái bóng là không ngồi.",
+     "prompt": "Roadside at sunset. A kind-looking old traveller sits on a milestone and offers a peach to the viewer. His shadow does not sit: it stands behind him on the shrine wall, tall and thin, its arms already open. Warm, friendly light on the man, the shadow colder than it should be. Peach, dust, ink blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_conthientai",
+     "vi": "Con nhỏ bị bắt đi",
+     "y": "Phòng con còn ấm, cửa sổ mở toang.",
+     "prompt": "A child's empty room at night, seen from the doorway. The window stands open and the curtain blows inward. The blanket is thrown back. On the floor a wooden toy sword and one small shoe; torn paper talismans lead like footprints to the window sill. Nobody is in the picture. Moonlight, one night lamp still burning. Blue, with a small warm circle.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kn_conlon",
+     "vi": "Con lớn bị gài bẫy",
+     "y": "Tiệc linh đình, một ghế trống, một cái bẫy.",
+     "prompt": "Wide shot of a lavish banquet from behind the empty chair of the guest of honour. All guests smile and raise their cups toward the chair. In the foreground a jade family token lies in spilled wine. Behind the heavy curtains one can see the taut line of a rope and the tips of boots. Red and gold, over-lit, shadows too sharp.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "F",
+   "ten": "Cảnh lớn của một đời",
+   "uutien": 1,
+   "cachlam": "nen",
+   "noi": "Các cảnh đang mượn nền chung. Chỗ gắn ghi ở từng hình.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_cau",
+     "vi": "Cầu Nại Hà, nơi chọn cách sang kiếp (dongkiep.js, quaCau)",
+     "y": "Ai cũng qua đây một lần, có người qua nhiều lần.",
+     "prompt": "Majestic long shot along an ancient stone bridge over a dark river filled with drifting lights. In the middle stands a tiny tea stall with steam and one lamp. Countless silent travellers cross as soft translucent silhouettes, all going the same way. Red spider lilies cover the near bank in the foreground. Mist hides the far end. Black water, lily red, small gold lights.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_dem",
+     "vi": "Đêm trong thành (thay cho bản mượn dem → pho)",
+     "y": "Thành ngủ, chỉ còn một ô cửa sáng.",
+     "prompt": "Quiet city street at midnight after rain, camera low over wet paving stones. A few lanterns, and one lit window on an upper floor where a shadow is still reading. A cat crosses in the distance. The moon is behind thin cloud. Deep teal night, pools of amber on the stones.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_tuulau",
+     "vi": "Tửu lâu (thay cho bản mượn tuulau → tra)",
+     "y": "Chỗ nghe được mọi chuyện trong thiên hạ.",
+     "prompt": "Upper floor of a lively wooden wine house at dusk, seen from a corner table. Steaming dishes and wine jars in the foreground, blurred guests at the sides, an open balcony in the middle with a river town lighting its lamps below. Hanging lanterns, warm bustle. Red wood, gold, a strip of blue evening.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_phongtra",
+     "vi": "Phòng trong nhà (thay cho bản mượn phongtra → tra)",
+     "y": "Hai chén trà, ngoài trời mưa.",
+     "prompt": "Small home interior on a rainy afternoon. Low table with two steaming cups, two cushions, one of them more worn. A guqin by the round window, rain on banana leaves outside. Soft light from the window, warm wood, sage green. Intimate, calm, nobody there yet.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_nhacu",
+     "vi": "Nhà cũ (khoá đang có, vẽ lại; vẽ xong thì bỏ dòng nhacu trong NENM ở ui.js, không thì game vẫn lấy tranh khác)",
+     "y": "Nơi duy nhất vẫn nhớ tên cúng cơm của ngươi.",
+     "prompt": "Eye-level shot from the gate into an old family courtyard in the evening. Mossy bricks, a persimmon tree full of orange fruit, laundry on a bamboo pole, a small stool by the kitchen door, thin smoke from the chimney. Height marks of a growing child are cut into the door post in the foreground. Gentle gold light, soft green, persimmon orange.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_cuoi",
+     "vi": "Lễ kết đạo lữ (W.f.luNg)",
+     "y": "Từ nay thọ nguyên của hai người tính chung.",
+     "prompt": "Mountain pavilion at blue hour decorated with red silk. Two lamps burn side by side on a small altar, two cups are tied together with a red thread. Cherry petals drift through the open sides; behind, a sea of clouds and the first two stars. No people. Red silk, deep blue, petal pink.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_tang",
+     "vi": "Đám tang, người thân mất",
+     "y": "Bữa cơm vẫn dọn thêm một cái bát.",
+     "prompt": "Courtyard under light snow with white mourning banners hanging still. In the foreground a table with one empty bowl and a pair of chopsticks laid neatly across it, snow beginning to settle on the rim. The house door is open and dark. White, ash, unpainted wood, one tiny incense ember.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kiep1",
+     "vi": "Thiên kiếp bậc thấp (Kết Đan, Nguyên Anh)",
+     "y": "Lần đầu tiên trời nhìn xuống đúng ngươi.",
+     "prompt": "Extreme wide shot. A single tiny cultivator, seen from behind, stands on a lone rock peak. Above, black storm clouds turn in a huge spiral, and in its eye the first lightning bolt is gathering, not yet fallen. Pine trees bend away from the peak. Slate, violet, one white point of light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kiep2",
+     "vi": "Thiên kiếp bậc cao (Hoá Thần tới Độ Kiếp)",
+     "y": "Trời không thử nữa, trời muốn giết.",
+     "prompt": "Vast shot of a shattered mountain range. Nine rings of gold and violet lightning come down one inside the other like a cage around a small glowing barrier. Broken peaks float. The sky itself is cracked like old glaze, with darkness behind the cracks. Violent light and deep shadow, gold, violet, ink.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kiep3",
+     "vi": "Thiên kiếp Tiên Giới",
+     "y": "Thứ sau bầu trời mở mắt ra, và nó không giận.",
+     "prompt": "An immortal palace, tiny at the bottom of the frame. Behind the broken sky an enormous eye is opening, calm and indifferent, its iris made of slowly turning stars. White lightning falls in silence like steady rain. No anger, only attention. Pearl white, pale gold, black.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_dotpha",
+     "vi": "Đột phá thành công",
+     "y": "Một cánh cửa trong người vừa bật mở.",
+     "prompt": "Inside a cave at the instant it bursts open. The roof has lifted off; stones, petals and drops of water hang weightless around an empty glowing prayer mat. Above, the clouds part in the shape of a long winding dragon. Light pours upward, not down. Jade green, white gold, warm rock.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_thatbai",
+     "vi": "Đột phá hỏng, trọng thương",
+     "y": "Mười năm công sức chảy ra theo kẽ gạch.",
+     "prompt": "Dark round meditation chamber seen from above. The floor has cracked outward from the empty mat in the centre; a thin stream of light runs along the cracks and drains away into the ground. All lamps are out but one, smoking. An overturned bowl. Charcoal, dull blue, dying gold light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "G",
+   "ten": "Hai mươi cảnh kết",
+   "uutien": 3,
+   "cachlam": "nen",
+   "noi": "machui.js, trang Kết cục và màn cuối đời: gắn theo mã kết cục, khoá kt_<số>. Con bên kia đọc danh sách kết cục trong code rồi tự ghép, một tranh dùng được cho nhiều kết cục gần nhau.",
+   "tham": "mau_canh",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "bg_kt_1",
+     "vi": "Lên đỉnh một mình",
+     "y": "Thắng hết rồi, chẳng còn ai để kể.",
+     "prompt": "A single figure sits on the highest peak above an endless sea of clouds, seen from behind, very small. The stars are so near that they reflect on the sword beside him. A second cup stands filled and untouched. Deep indigo, silver. Magnificent and empty.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_2",
+     "vi": "Bỏ ngai, về quê",
+     "y": "Vương miện treo hàng rào, chiều về ăn cơm.",
+     "prompt": "Close foreground of an immortal's golden crown hanging on a crooked farm fence with a sparrow sitting in it. Behind, soft focus: rice fields at sunset, a small house, kitchen smoke, someone waving from the door. Warm gold, green, evening pink.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_3",
+     "vi": "Chết dưới tay kẻ thù",
+     "y": "Kiếm còn đây, người thì không.",
+     "prompt": "Straight-down shot of a sword lying in shallow clear water over pebbles, the surface mirroring a red evening sky. Ripples are just fading, as if someone had fallen a moment ago outside the frame. No body, no blood. Red, steel, dark stones.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_4",
+     "vi": "Hết thọ, chết già",
+     "y": "Đi nhẹ như ngủ quên buổi sáng.",
+     "prompt": "Quiet morning on a wooden porch. An old empty chair with a blanket folded neatly over the arm and a walking stick leaning beside it. Plum petals fall onto the seat. A cup of tea still gives off a last thread of steam. Pale sun, soft pink, old wood.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_5",
+     "vi": "Chết vì thiên kiếp",
+     "y": "Chỉ sót lại một vòng tròn không cháy.",
+     "prompt": "High angle on a scorched mountain top after the storm. Everything is black glass and ash except one perfect unburned circle of green grass in the centre, with a pair of footprints in it. Ash floats upward into a clearing sky. Black, green, thin silver light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_6",
+     "vi": "Nhập ma",
+     "y": "Có cả thiên hạ, và không còn là mình.",
+     "prompt": "Frontal shot of a throne in a palace of black lacquer under red moonlight. Someone sits there with the face lost in darkness; chains made of shadow run from the throne to every column, and it is not clear who is chained to whom. Black, blood red, cold highlights.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_7",
+     "vi": "Làm trời mới",
+     "y": "Trời lành lại, vì có một người đã thành trời.",
+     "prompt": "Immense landscape at daybreak. The crack across the sky is closing like a healed scar, and the clouds take the shape of a gentle giant figure bending over the land, arms around the horizon. Tiny villages below, kites in the air. Soft blue, cream, first gold.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_8",
+     "vi": "Sống bên người thương",
+     "y": "Hai đôi giày cũ cạnh một cánh cửa.",
+     "prompt": "Low close shot at a house door on a snowy night. Two pairs of old shoes, one larger and one smaller, leaning on each other. Light from the door gap, a clay pot of porridge steaming on the step. Snow falls outside the circle of light. Lantern gold, blue snow.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_9",
+     "vi": "Lập tông môn lưu danh",
+     "y": "Tượng to thế mà chẳng đứa nào ngước lên.",
+     "prompt": "Morning at a grand mountain gate. A giant weathered statue covered with moss and birds' nests stands beside the stairs, its features worn away. A crowd of new disciples runs past beneath it, late for class, none looking up. One has hung a cloak on its stone finger. Fresh green, stone, bright uniforms.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_10",
+     "vi": "Gia tộc nghìn năm",
+     "y": "Nghìn năm hương khói, bắt đầu từ một cái tên.",
+     "prompt": "Deep one-point perspective of an ancestral hall. Rows of blank wooden tablets rise in steps and fade into darkness. On the front altar a single candle is lit and a small hand from the edge of the frame sets down a bowl of rice. Dark red wood, candle gold.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_11",
+     "vi": "Bị quên",
+     "y": "Bia mòn hết chữ, thành cái ghế cho trẻ con.",
+     "prompt": "Sunny hillside. A stone tablet lies on its side, its inscription worn completely smooth by rain. A village child sits on it swinging the legs and eating a peach, seen from behind, a buffalo grazing nearby. Wild flowers. Peaceful daylight, no sadness in the picture itself.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_12",
+     "vi": "Làm quan phàm trần",
+     "y": "Không linh căn, vẫn cứu được một huyện.",
+     "prompt": "Interior of a modest magistrate's office. In the foreground a worn seal on a desk, piles of petitions, a patched official robe over the chair. Through the open doors, in bright sun, a crowd of farmers has left baskets of fruit on the steps and bows. Honest light, ink blue, straw.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_13",
+     "vi": "Phú thương thiên hạ",
+     "y": "Tiên nhân bay qua cũng phải ghé mua hàng.",
+     "prompt": "Panorama of a harbour at sunrise full of merchant ships that all fly the same plain orange flag. Cranes, porters, crates of spirit stones; a cultivator on a flying sword queues politely at the counter in the foreground. Rich gold light, sea green, orange.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_14",
+     "vi": "Thần y không linh căn",
+     "y": "Mỗi ngọn đèn là một người được chữa khỏi.",
+     "prompt": "Night view over a valley. Hundreds of villagers come along the paths, each carrying a lantern, and the lines of light all meet at one small clinic with an open door. Herbs dry under the eaves in the foreground. Deep blue hills, rivers of warm light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_15",
+     "vi": "Hồn phi phách tán",
+     "y": "Không còn cả kiếp sau.",
+     "prompt": "Over a dark still lake at night the outline of a human figure is coming apart into thousands of paper butterflies. Half of the figure is already gone. The reflection in the water is empty. No fear in the pose, arms slightly open. Black, paper white, a few edges glowing blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_16",
+     "vi": "Mắc kẹt trong gương",
+     "y": "Cung điện chỉ có trong mặt băng.",
+     "prompt": "Wide frozen lake on a clear day. In the ice a splendid palace is reflected in full detail, with one tiny figure knocking from below; above the ice there is only an empty snowfield. A crack begins at the reflected gate. Ice blue, white, gold only in the reflection.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_17",
+     "vi": "Phá chuồng, cả thiên hạ được thả",
+     "y": "Cả thiên hạ ra khỏi chuồng.",
+     "prompt": "Dawn over an endless field of broken wooden cages. Thousands of small glowing worlds rise into the open sky like lanterns at a festival. In the foreground a snapped padlock in the grass. Seen from low in the grass, looking up. Rose, teal, honey, spreading light.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_18",
+     "vi": "Thay chỗ Chủ Trại",
+     "y": "Cái ghế không bao giờ trống lâu.",
+     "prompt": "The same night field and campfire as in key bg_q_chutrai, now without the farmer. The stool is empty, a pair of large muddy boots waits next to it, neatly placed, toes toward the viewer. In the foreground a much smaller pair of shoes has just been taken off. The caged lights glow far behind. Orange, deep blue.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame.",
+     "thamthem": [
+      "bg_q_chutrai (vẽ trước, đính kèm để giữ đúng cánh đồng và bếp lửa)"
+     ]
+    },
+    {
+     "khoa": "bg_kt_19",
+     "vi": "Ngược cầu, đi lại từ đầu",
+     "y": "Đi ngược cầu thì về lại mùa xuân năm ấy.",
+     "prompt": "Misty stone bridge seen from the middle. A line of wet footprints leads back toward the near bank, where the mist opens on a small village in spring: peach blossom, a rooster on a wall, a kitchen door open. The far end behind is dark. Warm opening in a cool frame. Grey, blossom pink, fresh green.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    },
+    {
+     "khoa": "bg_kt_20",
+     "vi": "Kết thật",
+     "y": "Một ngày bình thường, không có gì vỡ.",
+     "prompt": "A lively village street at noon under a completely ordinary, whole blue sky. Children fly one small kite, somebody argues about cabbage, an old sweeper dozes in the shade with a familiar broom. No magic anywhere. The camera is at human height, like a memory. Clean daylight, honest colours.\n\nVertical 2:3 painted key art for a Chinese xianxia fantasy game, in the same painting style as the attached reference image: rich digital gouache with visible brushwork, crisp dark shapes in front, ink-wash mist and soft edges behind, clear depth in three layers. Keep the lowest quarter of the picture calm and darker, because the game lays text over it. Any surface that would carry writing stays blank. No text, no letters, no seals, no logo, no watermark, no frame."
+    }
+   ]
+  },
+  {
+   "ma": "H",
+   "ten": "Yêu thú vẽ lại và thêm mới",
+   "uutien": 1,
+   "cachlam": "cat",
+   "noi": "Tám khoá q_* đang có là nét mực đen trắng, vẽ lại cùng tên thì game tự nhận. Khoá y_* mới: thêm vào bảng quái ở data.js, D.QUAI và bảng quái Vạn Tượng Cảnh.",
+   "tham": "mau_quai",
+   "kho": "2:3",
+   "hinh": [
+    {
+     "khoa": "q_lang",
+     "vi": "Yêu Lang",
+     "y": "Bộ lông là khói.",
+     "prompt": "A demon wolf the size of a horse, low hunting stance, head down, weight on the front legs, about to leap toward the left. Its fur turns to black smoke along the spine and tail. Pale burning eyes, one torn ear, lips just lifting. Rim light from behind, cool.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_xa",
+     "vi": "Độc Giác Mãng",
+     "y": "Một chiếc sừng ngọc duy nhất.",
+     "prompt": "A giant python with one cracked jade horn, body coiled in a loose tower with the head pulled back in an S, ready to strike. Wet moss-green scales, cream belly, old scars where scales grew back crooked. The tail tip rests on a crushed bronze bell.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_cay",
+     "vi": "Thụ Yêu",
+     "y": "Bùa đỏ treo đầy cành.",
+     "prompt": "An ancient tree demon walking on root legs, one root lifted mid step. The bark face is a tired old man's, off centre in the trunk. Small red paper charms, all blank, and one forgotten bird's nest hang from the branches. Hunched, heavy, slow.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_cot",
+     "vi": "Khô Lâu Binh",
+     "y": "Lính chết vẫn đứng nghiêm.",
+     "prompt": "A skeletal soldier in rusted lamellar armour stands at attention with a broken halberd, chin up, as if still waiting for an order. Blue soul fire burns inside the rib cage and lights the armour from within. A faded sash knot tied with great care.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_nhen",
+     "vi": "Huyết Nhện",
+     "y": "Chân trong như thuỷ tinh.",
+     "prompt": "A giant blood-red spider seen from three-quarter front, two front legs raised like hooks. The legs are translucent like red glass and refract light. On its back a pattern like a porcelain mask with closed eyes. One silk thread in its claws, pulled tight.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_giao",
+     "vi": "Lôi Giao",
+     "y": "Chớp chạy giữa hai sợi râu.",
+     "prompt": "A wingless flood dragon rising in a spiral, head turned toward the viewer, short unfinished horns because it is not a true dragon yet. Storm-blue scales, pale throat, small lightning jumping between its long whiskers. Proud and impatient.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_ho",
+     "vi": "Bạch Ngạch Hổ",
+     "y": "Vằn mực trôi như khói.",
+     "prompt": "A massive tiger with long white brows like an old general, walking forward with slow confidence, shoulders high. The black stripes lift off the fur and drift like ink in water. Eyes calm, almost bored.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "q_quy",
+     "vi": "La Sát Quỷ",
+     "y": "Tóc dài che kín mặt.",
+     "prompt": "A tall ghost in layered tattered funeral robes that cover the whole body to the floor, long black hair hiding the face completely, sleeves far too long, standing slightly crooked as if hung from above. One pale hand holds an unlit paper lantern.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_rua",
+     "vi": "Huyền Quy, vùng biển ngoài",
+     "y": "Cõng cả một ngôi miếu nhỏ.",
+     "prompt": "An enormous black tortoise, neck stretched up, gentle ancient eyes. On its shell a tiny ruined temple with a crooked pine and one lit window. Barnacles, seaweed, water still running off the edge of the shell.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_buom",
+     "vi": "Mộng Điệp, vùng rừng",
+     "y": "Cánh vẽ những gương mặt đang ngủ.",
+     "prompt": "A great moth demon with wings fully open facing the viewer. The wing pattern reads as rows of sleeping human faces in soft cream and rust. Feathered antennae, a small furry body, golden dust falling from the wing edges.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_sa",
+     "vi": "Sa Trùng, vùng cát",
+     "y": "Miệng là vòng răng đá.",
+     "prompt": "A colossal sand worm bursting upward in an arc, rings of stone teeth in the open mouth, sand pouring from the folds of its armoured skin. Embedded in its hide: old spearheads and a wagon wheel, showing its size.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_bangho",
+     "vi": "Tuyết Hồ chín đuôi, vùng tuyết",
+     "y": "Chín đuôi mở như quạt.",
+     "prompt": "A snow-white nine-tailed fox sitting upright with perfect manners, tails spread like a fan behind it, head slightly tilted, eyes ice blue and clearly amused. Frost spreads from its front paw. Elegant first, dangerous second.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_doi",
+     "vi": "Huyết Bức Vương, hang động",
+     "y": "Quấn cánh như khoác áo choàng.",
+     "prompt": "A giant bat king standing upright, wings wrapped around the body like a nobleman's cloak, only the narrow face and ruby eyes showing. Fur collar silver with age, one wing edge torn and stitched with red thread.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_ca",
+     "vi": "Côn, vùng trời biển",
+     "y": "Trên lưng chở mây.",
+     "prompt": "A whale-sized sky fish gliding to the left, back covered with clouds and a small flock of birds, long trailing fins like silk banners, belly pale as the moon. Tiny calm eye. Weightless, solemn.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_giay",
+     "vi": "Người Giấy",
+     "y": "Má đánh phấn hồng, góc áo đang cháy.",
+     "prompt": "A life-size funeral servant folded from white paper, painted round red cheeks and a fixed polite smile, joints visible as folds, hands together in greeting. One lower corner of its robe is burning with a small slow flame it has not noticed.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_kiem",
+     "vi": "Kiếm Trủng Chi Linh",
+     "y": "Thân người ghép từ kiếm gỉ.",
+     "prompt": "A humanoid spirit made of hundreds of floating rusted swords, all pointing the same way like fish in a school, forming head, shoulders and an outstretched arm. In the chest one single sword is still clean and bright.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_guong",
+     "vi": "Kính Yêu",
+     "y": "Tay thò ra từ chính mặt gương.",
+     "prompt": "A tall standing bronze mirror with dragon feet, green with age. Two long thin grey arms reach out of its own dark surface and hold the frame from the front. In the mirror nothing is reflected but a second, smaller pair of eyes.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "y_nui",
+     "vi": "Sơn Thần nổi giận",
+     "y": "Miếu nhỏ ngay giữa ngực.",
+     "prompt": "A mountain god built of stone, moss and pine trees, half risen from sitting, one fist on the ground. A small old shrine with a burning incense stick is embedded in its chest, and one hand protects it. Angry stone brow, but careful hands.\n\nFull body of one creature, nothing cropped, isolated on a transparent background, crisp edges, no ground, no cast shadow, vertical 2:3. Painted in the same style as the attached reference image: dark fantasy bestiary art with xianxia taste, visible brushwork, believable anatomy and weight, strong silhouette that is readable at small size. No text, no logo, no watermark."
+    }
+   ]
+  },
+  {
+   "ma": "I",
+   "ten": "Mốc trên bản đồ",
+   "uutien": 2,
+   "cachlam": "catnho",
+   "noi": "ui.js, hàm vẽ nơi chốn dùng khoá m_<loại>. Tám kỳ quan thêm n.tranh = \"m_kq_<số>\". Thu về rộng 200 px.",
+   "tham": "mau_moc",
+   "kho": "1:1",
+   "hinh": [
+    {
+     "khoa": "m_kq_0",
+     "vi": "Long Cốt Đảo",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_1",
+     "vi": "Vườn Vạn Độc",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_2",
+     "vi": "Gốc Kiến Mộc",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_3",
+     "vi": "Chiến Trường Vạn Năm",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_4",
+     "vi": "Thành Dưới Cát",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_5",
+     "vi": "Thang Lên Trời",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_6",
+     "vi": "Quan Tài Huyền Băng",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_kq_7",
+     "vi": "Kiếp Lôi Mộc",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_trano",
+     "vi": "Quán trọ, tửu lâu",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_chua",
+     "vi": "Cổ tự",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_ben",
+     "vi": "Bến đò",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_loidai",
+     "vi": "Lôi đài",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_cho",
+     "vi": "Chợ",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_duoc",
+     "vi": "Dược viên",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_miu",
+     "vi": "Miếu hoang",
+     "tam": "I2"
+    },
+    {
+     "khoa": "m_thap",
+     "vi": "Vô Tận Tháp",
+     "tam": "I1"
+    },
+    {
+     "khoa": "m_dongphu",
+     "vi": "Động phủ của ngươi",
+     "tam": "I2"
+    }
+   ]
+  },
+  {
+   "ma": "K",
+   "ten": "Vật phẩm",
+   "uutien": 2,
+   "cachlam": "catnho",
+   "noi": "Hiện ô đồ dùng biểu tượng một màu. Vẽ xong thu về 128 px, gói chung vào img/goi_vp.json, giaodien.js đọc theo khoá vp_*. Màu phẩm vẫn do viền ô quyết định nên hình để màu tự nhiên.",
+   "tham": "mau_vat",
+   "kho": "1:1",
+   "hinh": [
+    {
+     "khoa": "vp_kiem1",
+     "vi": "Kiếm sắt",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_kiem2",
+     "vi": "Linh kiếm",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_kiem3",
+     "vi": "Tiên kiếm",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_dao",
+     "vi": "Đao",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_thuong",
+     "vi": "Thương",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_quat",
+     "vi": "Quạt",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_dan",
+     "vi": "Cổ cầm",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_chuong",
+     "vi": "Chuông",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_dinh",
+     "vi": "Đỉnh luyện đan",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_an",
+     "vi": "Ấn",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_guong",
+     "vi": "Gương",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_co",
+     "vi": "Cờ trận",
+     "tam": "K1"
+    },
+    {
+     "khoa": "vp_ao1",
+     "vi": "Áo vải",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_ao2",
+     "vi": "Pháp bào",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_ao3",
+     "vi": "Tiên y",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_giap",
+     "vi": "Hộ tâm kính",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_nhan",
+     "vi": "Nhẫn trữ vật",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_ngoc",
+     "vi": "Ngọc bội",
+     "tam": "K2"
+    },
+    {
+     "khoa": "vp_dan1",
+     "vi": "Đan thường",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_dan2",
+     "vi": "Linh đan",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_dan3",
+     "vi": "Tiên đan",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_binh",
+     "vi": "Bình đan",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_phu",
+     "vi": "Phù lục",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_giay",
+     "vi": "Ngọc giản",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_sach",
+     "vi": "Bí kíp",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_sat",
+     "vi": "Huyền Thiết",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_linhngoc",
+     "vi": "Linh Ngọc",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_tinhkim",
+     "vi": "Tinh Kim",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_thao",
+     "vi": "Linh Thảo",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_lien",
+     "vi": "Tuyết Liên",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_sam",
+     "vi": "Huyết Sâm",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_yeudan",
+     "vi": "Yêu Đan",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_cot",
+     "vi": "Yêu Cốt",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_hon",
+     "vi": "Tàn Hồn",
+     "tam": "K4"
+    },
+    {
+     "khoa": "vp_lt1",
+     "vi": "Linh thạch",
+     "tam": "K5"
+    },
+    {
+     "khoa": "vp_lt2",
+     "vi": "Đống linh thạch",
+     "tam": "K5"
+    },
+    {
+     "khoa": "vp_troi",
+     "vi": "Mảnh trời",
+     "tam": "K5"
+    },
+    {
+     "khoa": "vp_ruou",
+     "vi": "Rượu",
+     "tam": "K3"
+    },
+    {
+     "khoa": "vp_trung",
+     "vi": "Trứng linh thú",
+     "tam": "K5"
+    },
+    {
+     "khoa": "vp_lenh",
+     "vi": "Lệnh bài",
+     "tam": "K3"
+    }
+   ]
+  },
+  {
+   "ma": "L",
+   "ten": "Người đi đường",
+   "uutien": 2,
+   "cachlam": "catnho",
+   "noi": "duongdi.js, hằng HINH đang là bóng đen một màu. Thay bằng hình vẽ cao 96 px, gói vào img/goi_dd.json, giữ khoá loại đi đường. Người vẽ quay mặt sang phải, code tự lật.",
+   "tham": "mau_moc",
+   "kho": "1:1",
+   "hinh": [
+    {
+     "khoa": "dd_ganh",
+     "vi": "Gánh hàng",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_tu1",
+     "vi": "Nữ tán tu",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_tu2",
+     "vi": "Nam tán tu",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_kiem",
+     "vi": "Ngự kiếm",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_su",
+     "vi": "Sư khổ hạnh",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_lao",
+     "vi": "Lão già chống gậy",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_nong",
+     "vi": "Nông dân",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_linh",
+     "vi": "Lính tuần",
+     "tam": "L1"
+    },
+    {
+     "khoa": "dd_xe",
+     "vi": "Xe bò",
+     "tam": "L2"
+    },
+    {
+     "khoa": "dd_ngua",
+     "vi": "Người cưỡi ngựa",
+     "tam": "L2"
+    },
+    {
+     "khoa": "dd_huou",
+     "vi": "Hươu",
+     "tam": "L2"
+    },
+    {
+     "khoa": "dd_cao",
+     "vi": "Cáo",
+     "tam": "L2"
+    },
+    {
+     "khoa": "dd_hac",
+     "vi": "Hạc bay",
+     "tam": "L2"
+    },
+    {
+     "khoa": "dd_tho",
+     "vi": "Thỏ ngọc",
+     "tam": "L2"
+    }
+   ]
+  },
+  {
+   "ma": "M",
+   "ten": "Chân dung mười tán tu, bản nam và bản nữ",
+   "uutien": 2,
+   "cachlam": "nguoi",
+   "noi": "Mười nhân vật có chuyện dài hiện bốc mặt ngẫu nhiên. Vẽ xong gắn p.anh = \"lk<mã>_f\" hoặc \"lk<mã>_m\" lúc sinh người (langkhach.js, hàm them). Mặt phải qua bước lấy mốc (moc.js) như các mặt khác. Phần mặt người khác vẫn do Duet lo, đừng động vào khoá cũ.",
+   "tham": "mau_nguoi",
+   "kho": "4:5",
+   "hinh": [
+    {
+     "khoa": "lktron_f",
+     "vi": "Người trốn kiệu hoa, nữ",
+     "y": "Bướng, vui, không hối hận.",
+     "prompt": "A 24-year-old woman with a round lively face, thick straight brows and a crooked grin showing one slightly uneven tooth. Loose black hair tied with one red wedding ribbon. A travel robe she cut herself out of a red wedding dress, uneven hem, gold embroidery left on one sleeve only, pear in hand.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lktron_m",
+     "vi": "Người trốn kiệu hoa, nam",
+     "y": "Bướng, vui, không hối hận.",
+     "prompt": "A 26-year-old man with a sharp chin, dimples and laughing narrow eyes, messy hair under a crooked groom's hairpin. Red groom's jacket worn inside out over a plain travel shirt, sleeves rolled, half a pear in his hand.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkkiem_f",
+     "vi": "Kiếm khách kiếm gãy, nữ",
+     "y": "Lạnh, mệt, nói ít.",
+     "prompt": "A 25-year-old woman with a long narrow face, high cheekbones, dark circles under very clear eyes. Black hair half tied, a few white strands. High-collared indigo robe, tidy and faded, bandaged knuckles. The hilt of a broken sword over her shoulder.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkkiem_m",
+     "vi": "Kiếm khách kiếm gãy, nam",
+     "y": "Lạnh, mệt, nói ít.",
+     "prompt": "A 28-year-old man with a square jaw, light stubble, one old cut through the left eyebrow. Black hair half tied. Faded indigo robe closed to the neck, bandaged knuckles, the hilt of a broken sword over his shoulder. He looks at the viewer as if measuring distance.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkdan_f",
+     "vi": "Người ôm đàn không dây, nữ",
+     "y": "Hiền, lặng, nghe nhiều hơn nói.",
+     "prompt": "A 27-year-old woman with a soft oval face, sleepy single-lidded eyes and a small mole under the lip. Pale green robe with one carefully patched sleeve, hair in a low loose braid. She embraces the end of a stringless guqin, cheek almost touching the wood.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkdan_m",
+     "vi": "Người ôm đàn không dây, nam",
+     "y": "Hiền, lặng, nghe nhiều hơn nói.",
+     "prompt": "A 29-year-old man with a thin gentle face, downcast long lashes, calm mouth. Pale green robe with a patched sleeve, long hair tied low with string from an instrument. His fingers rest on the end of a stringless guqin.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lksan_f",
+     "vi": "Thợ săn tiền thưởng, nữ",
+     "y": "Tự tin, tính toán, thích hơn thua.",
+     "prompt": "A 26-year-old woman with a strong jaw, tanned skin, small scar on the brow and a confident half smile. Fitted dark red robe with leather bracers and shoulder guard, high ponytail, coin purse hanging from the saber belt. Collar high, practical clothes, arms crossed.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lksan_m",
+     "vi": "Thợ săn tiền thưởng, nam",
+     "y": "Tự tin, tính toán, thích hơn thua.",
+     "prompt": "A 30-year-old man with a broken-and-healed nose, wide grin, tanned skin. Dark red robe under scuffed leather armour, a toothpick at the corner of the mouth, rolled blank posters under his arm.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkthuoc_f",
+     "vi": "Thầy lang bị đuổi, nữ",
+     "y": "Tử tế tới mức quên ăn.",
+     "prompt": "A 28-year-old woman with freckles, tired kind eyes and flushed cheeks from work. Simple brown robe, sleeves tied up with a white cord, headscarf slipping, strap of a herb basket across the chest, a leaf stuck in her hair.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkthuoc_m",
+     "vi": "Thầy lang bị đuổi, nam",
+     "y": "Tử tế tới mức quên ăn.",
+     "prompt": "A 32-year-old man with a lean face, short beard, round tired eyes with laugh lines. Brown robe, sleeves tied up with a white cord, ink and herb stains on his fingers, acupuncture case at the shoulder.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkbac_f",
+     "vi": "Con bạc thua mất tên, nữ",
+     "y": "Quyến rũ, không đoán được bài.",
+     "prompt": "A 27-year-old woman with a heart-shaped face, long eyes, one brow raised and an unreadable smile. Violet silk robe worn loose over one shoulder with a dark inner robe fully covering the chest, long earrings, one missing. Three dice between her fingers. Side light, one half of the face in shade.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkbac_m",
+     "vi": "Con bạc thua mất tên, nam",
+     "y": "Quyến rũ, không đoán được bài.",
+     "prompt": "A 29-year-old man with elegant narrow features, long hair over one shoulder, an unreadable smile. Violet robe with a dark inner robe, a pale band on the finger where a ring used to be. He rolls three dice over his knuckles.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkthanh_f",
+     "vi": "Người tự xưng truyền nhân, nữ",
+     "y": "Oai phong tự chế.",
+     "prompt": "A 24-year-old woman with a small round chin lifted very high, bright stubborn eyes, sunburnt nose. White robe patched many times with different whites, homemade wooden crown slightly crooked, back straight like a queen, a broom held like a sceptre.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkthanh_m",
+     "vi": "Người tự xưng truyền nhân, nam",
+     "y": "Oai phong tự chế.",
+     "prompt": "A 25-year-old man with big ears and a serious long face trying to look noble. White robe patched many times, homemade wooden crown, chin up, one hand behind his back, the other on a broom held like a sceptre.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkho_f",
+     "vi": "Kẻ giấu tai dưới nón, nữ",
+     "y": "Nhát người mà mắt rất tinh.",
+     "prompt": "A 24-year-old adult fox spirit woman with two soft russet fox ears, amber eyes looking sideways, a pointed chin and wild short hair. Warm brown robe with a big collar pulled up to the mouth, straw hat with two mended holes hanging on her back, both hands gripping the hat string.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkho_m",
+     "vi": "Kẻ giấu tai dưới nón, nam",
+     "y": "Nhát người mà mắt rất tinh.",
+     "prompt": "A 26-year-old adult fox spirit man with two soft russet fox ears, one folded, amber eyes, sharp canine just visible. Shaggy hair, warm brown robe with a big collar, straw hat with two mended holes on his back. Body turned away, eyes on the viewer.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkve_f",
+     "vi": "Hoạ sĩ vẽ người sắp chết, nữ",
+     "y": "Nhìn người như nhìn một bức tranh.",
+     "prompt": "A 30-year-old woman with a pale long face, heavy eyelids and an attentive, distant gaze. Hair pinned up with two brushes, ink on the cheek and fingers. Grey-blue robe with paint on the cuffs. She holds up a thumb to measure the viewer.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkve_m",
+     "vi": "Hoạ sĩ vẽ người sắp chết, nam",
+     "y": "Nhìn người như nhìn một bức tranh.",
+     "prompt": "A 31-year-old man with hollow cheeks, thin moustache, heavy eyelids and an attentive, distant gaze. Brush behind the ear, ink on the cheek and fingers, grey-blue robe with paint on the cuffs, a small folded paper in hand.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkquantai_f",
+     "vi": "Người kéo quan tài, nữ",
+     "y": "Khoẻ, thật thà, lì.",
+     "prompt": "A 26-year-old woman with a broad sunburnt face, strong neck and shoulders, warm steady eyes and a slow smile. Short practical braid, worn grey robe with a deep rope mark across the shoulder, rope wrapped around one forearm.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    },
+    {
+     "khoa": "lkquantai_m",
+     "vi": "Người kéo quan tài, nam",
+     "y": "Khoẻ, thật thà, lì.",
+     "prompt": "A 28-year-old man with a broad sunburnt face, short beard, thick brows and warm steady eyes. Worn grey robe with a deep rope mark across the shoulder, a coil of rope on the arm, a small wild flower tucked in his belt.\n\nHalf-length character portrait, head and both shoulders fully inside the picture, head in the upper half, three-quarter view, eyes looking at the viewer, on a plain light grey background, vertical 4:5. Painted in the same style as the attached reference image: soft key light from the upper left, natural skin with texture, individual face with small imperfections, both eyes the same size, level, and looking at the same point. Fully dressed adult. Avoid: doll face, airbrushed skin, identical beauty features, extra fingers. No text, no logo, no watermark."
+    }
+   ]
+  }
+ ],
+ "tam": [
+  {
+   "ma": "I1",
+   "lo": "I",
+   "cot": 3,
+   "hang": 3,
+   "khoa": [
+    "m_kq_0",
+    "m_kq_1",
+    "m_kq_2",
+    "m_kq_3",
+    "m_kq_4",
+    "m_kq_5",
+    "m_kq_6",
+    "m_kq_7",
+    "m_thap"
+   ],
+   "kho": "1:1",
+   "prompt": "9 separate small map landmarks for a game, arranged in a clean grid of 3 columns and 3 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. All seen from the same raised three-quarter angle and lit from the upper left, same scale, simple painterly shapes in the same style as the attached reference image, readable at 60 pixels wide. In reading order, left to right, top to bottom: (1) tiny island made of a dragon rib cage with two huts; (2) round walled garden with glowing coral and violet flowers; (3) gigantic tree trunk cut off by a ring of cloud; (4) mound bristling with broken spears and torn flags; (5) sand dune with three buried domes and lit lanterns; (6) thin rock peak with one endless zigzag stairway; (7) ice cave mouth with blue light inside; (8) charred bare tree with a small lightning bolt; (9) very tall slim pagoda whose top fades into cloud. No labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "I2",
+   "lo": "I",
+   "cot": 4,
+   "hang": 2,
+   "khoa": [
+    "m_trano",
+    "m_chua",
+    "m_ben",
+    "m_loidai",
+    "m_cho",
+    "m_duoc",
+    "m_miu",
+    "m_dongphu"
+   ],
+   "kho": "2:1",
+   "prompt": "8 separate small map landmarks for a game, arranged in a clean grid of 4 columns and 2 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow. All seen from the same raised three-quarter angle and lit from the upper left, same scale, simple painterly shapes in the same style as the attached reference image, readable at 60 pixels wide. In reading order, left to right, top to bottom: (1) two-storey wooden inn with red lanterns; (2) small mossy temple with incense smoke; (3) wooden pier with one moored boat; (4) stone duelling platform with four flags; (5) three market stalls with coloured awnings; (6) terraced herb garden with a tiny hut; (7) broken roadside shrine with a small stone fox; (8) cave home with a round door, a lamp and a thin waterfall. No labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "K1",
+   "lo": "K",
+   "cot": 3,
+   "hang": 3,
+   "khoa": [
+    "vp_kiem1",
+    "vp_kiem2",
+    "vp_kiem3",
+    "vp_dao",
+    "vp_thuong",
+    "vp_quat",
+    "vp_dan",
+    "vp_chuong",
+    "vp_co"
+   ],
+   "kho": "1:1",
+   "prompt": "9 separate game item illustrations arranged in a clean grid of 3 columns and 3 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. Same scale, same light from the upper left, same painterly finish as the attached reference image, true material colours. In reading order, left to right, top to bottom: (1) plain iron straight sword with a cloth-wrapped grip; (2) slender spirit sword with a line of blue light inside the blade; (3) translucent sword that looks cut from a starry night; (4) broad saber with a red tassel and a nicked edge; (5) spear with a white horsehair tassel, shown diagonally; (6) open folding war fan with iron ribs and painted mountains; (7) old guqin with one new string; (8) bronze hand bell with light in its cracks; (9) small triangular formation flag on a black pole. No hands, no labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "K2",
+   "lo": "K",
+   "cot": 3,
+   "hang": 3,
+   "khoa": [
+    "vp_dinh",
+    "vp_an",
+    "vp_guong",
+    "vp_ao1",
+    "vp_ao2",
+    "vp_ao3",
+    "vp_giap",
+    "vp_nhan",
+    "vp_ngoc"
+   ],
+   "kho": "1:1",
+   "prompt": "9 separate game item illustrations arranged in a clean grid of 3 columns and 3 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. Same scale, same light from the upper left, same painterly finish as the attached reference image, true material colours. In reading order, left to right, top to bottom: (1) small three-legged bronze cauldron with a wisp of smoke; (2) square jade seal with a crouching lion handle; (3) round bronze mirror with a completely dark surface; (4) folded grey cotton robe with a patch; (5) folded blue silk robe with cloud embroidery; (6) folded robe of white feathers with a soft glow; (7) round bronze chest guard with a dent; (8) dark metal ring with a tiny green stone; (9) carved jade pendant on a red cord. No hands, no labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "K3",
+   "lo": "K",
+   "cot": 3,
+   "hang": 3,
+   "khoa": [
+    "vp_dan1",
+    "vp_dan2",
+    "vp_dan3",
+    "vp_binh",
+    "vp_phu",
+    "vp_giay",
+    "vp_sach",
+    "vp_ruou",
+    "vp_lenh"
+   ],
+   "kho": "1:1",
+   "prompt": "9 separate game item illustrations arranged in a clean grid of 3 columns and 3 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. Same scale, same light from the upper left, same painterly finish as the attached reference image, true material colours. In reading order, left to right, top to bottom: (1) one round brown pill on a square of paper; (2) one jade-green pill with a faint inner light; (3) one golden pill with natural cloud lines, a thin halo; (4) white porcelain pill bottle with a red cloth stopper; (5) yellow paper talisman with abstract red brush strokes, not writing; (6) slim jade slip with dots of light inside; (7) old thread-bound book with a blank indigo cover; (8) brown wine gourd with a red ribbon; (9) black wooden command token with a blank face and a tassel. No hands, no labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "K4",
+   "lo": "K",
+   "cot": 3,
+   "hang": 3,
+   "khoa": [
+    "vp_sat",
+    "vp_linhngoc",
+    "vp_tinhkim",
+    "vp_thao",
+    "vp_lien",
+    "vp_sam",
+    "vp_yeudan",
+    "vp_cot",
+    "vp_hon"
+   ],
+   "kho": "1:1",
+   "prompt": "9 separate game item illustrations arranged in a clean grid of 3 columns and 3 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. Same scale, same light from the upper left, same painterly finish as the attached reference image, true material colours. In reading order, left to right, top to bottom: (1) chunk of dark meteoric iron with a blue sheen; (2) cluster of raw milky green jade; (3) golden crystal ore in grey rock; (4) bundle of silver-green herbs tied with straw; (5) white snow lotus with frost on the petals; (6) red ginseng root shaped a little like a tiny person; (7) murky orange beast core with smoke turning inside; (8) curved beast bone with old carved lines; (9) small glass lantern holding a blue wisp. No hands, no labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "K5",
+   "lo": "K",
+   "cot": 2,
+   "hang": 2,
+   "khoa": [
+    "vp_lt1",
+    "vp_lt2",
+    "vp_troi",
+    "vp_trung"
+   ],
+   "kho": "1:1",
+   "prompt": "4 separate game item illustrations arranged in a clean grid of 2 columns and 2 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow, square 1:1 picture. Same scale, same light from the upper left, same painterly finish as the attached reference image, true material colours. In reading order, left to right, top to bottom: (1) one translucent blue spirit stone, naturally cut; (2) small pile of seven blue spirit stones; (3) palm-sized shard of sky with moving clouds inside and edges like broken glass; (4) speckled spirit beast egg with one warm glowing crack. No hands, no labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "L1",
+   "lo": "L",
+   "cot": 4,
+   "hang": 2,
+   "khoa": [
+    "dd_ganh",
+    "dd_tu1",
+    "dd_tu2",
+    "dd_su",
+    "dd_lao",
+    "dd_nong",
+    "dd_linh",
+    "dd_kiem"
+   ],
+   "kho": "2:1",
+   "prompt": "8 separate small game characters in side view, all moving to the right, arranged in a clean grid of 4 columns and 2 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow. Same scale and light, simple painterly shapes in the same style as the attached reference image, clear walking silhouettes readable at 60 pixels high, small warm accents so they stand out on a dark map. In reading order, left to right, top to bottom: (1) peddler with two baskets on a shoulder pole; (2) adult woman wanderer, layered travel robe, straw hat, sword on her back; (3) adult man wanderer, dark travel robe, sword at the waist; (4) travelling monk with staff and wide bamboo hat; (5) old man with a cane and a gourd; (6) farmer with a hoe on the shoulder; (7) city guard with a spear; (8) adult cultivator standing on a flying sword, robe blowing back. No labels, no text, no grid lines, no watermark."
+  },
+  {
+   "ma": "L2",
+   "lo": "L",
+   "cot": 3,
+   "hang": 2,
+   "khoa": [
+    "dd_xe",
+    "dd_ngua",
+    "dd_huou",
+    "dd_cao",
+    "dd_hac",
+    "dd_tho"
+   ],
+   "kho": "3:2",
+   "prompt": "6 separate small game characters in side view, all moving to the right, arranged in a clean grid of 3 columns and 2 rows, each centred in its own cell with generous empty space around it, nothing touching or crossing into the next cell, isolated on a transparent background, no cast shadow. Same scale and light, simple painterly shapes in the same style as the attached reference image, clear walking silhouettes readable at 60 pixels high, small warm accents so they stand out on a dark map. In reading order, left to right, top to bottom: (1) ox cart with sacks and a dozing driver; (2) messenger on a trotting brown horse; (3) spotted deer walking; (4) red fox trotting; (5) white crane flying, wings spread; (6) white rabbit in mid hop. No labels, no text, no grid lines, no watermark."
+  }
+ ],
+ "tong": 194,
+ "lan": 137
+}

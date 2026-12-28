@@ -1,0 +1,9 @@
+process.env.TMLOI='1';const {doi,G,VT,S,DA,W,pk}=require('/tmp/vt.js');const CU=TKCU;const bad=/undefined|NaN|\[object|null/;const dem={},vd={};
+function xem(c,k){if(!c)return;const s=[c.txt,...(c.ch||[]).map(x=>x[0]),...(c.lua||[]).flatMap(x=>[x[0],x[1]])].join(' | ');if(bad.test(s))throw Error(k+' chữ hỏng '+s.slice(0,300));}
+for(let lan=0;lan<260;lan++){const L=doi(2+(lan%5));L.luot=60;const t=W.T();t.ng.forEach((p,i)=>{if(i<14)p.qh=20+i*4});L.lt=5e4;L.nl={thao:20,sat:9};G.ap('do:r2');L.tui.forEach(m=>m.cong=2);
+ if(!CU.dungCuc())continue;const c=L.mc.c,k=c.k;dem[k]=dem[k]||{};
+ let n=0;const giu=Math.random()<.5;while(L.mc.c&&n++<60){L.luot+=5;S().canh=null;S().hang=[];G.sauLuot&&G.sauLuot();let q=S().hang.slice();for(const x of q){xem(x,k);if(x.k!=='chon')continue;S().canh=x;let a=x.lua.filter(z=>!z[4]);if(L.mc.c&&L.mc.c.b===5)a=giu?a.filter(z=>z[2]==='mcCho'):a.filter(z=>z[2]==='mcMo');const l=pk(a);let r=G[l[2]](...(l[3]||[]));xem(S().canh,k);dem[k][l[0].slice(0,26)]=(dem[k][l[0].slice(0,26)]||0)+1;vd[k+l[2]+(l[3]||'')]=(S().canh||{}).txt;
+  let h=0;while(S().canh&&['chon','tran'].includes(S().canh.k)&&h++<12){const c2=S().canh;if(c2.k==='tran'){G.tuDanh();G.xongTran();xem(S().canh,k);continue}xem(c2,k);const l2=pk(c2.lua.filter(z=>!z[4]));G[l2[2]](...(l2[3]||[]));dem[k]['  '+l2[0].slice(0,24)]=(dem[k]['  '+l2[0].slice(0,24)]||0)+1;}
+  break}}
+ if(n>=60)dem[k].KET=(dem[k].KET||0)+1}
+console.log(JSON.stringify(dem,null,0).replace(/},/g,'},\n'));
