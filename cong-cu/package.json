@@ -1,1 +1,1 @@
-{ "name": "thien-khuyet-cong-cu", "private": true, "type": "module", "scripts": { "goi": "node goi.mjs" }, "devDependencies": { "esbuild": "^0.25.0" } }
+{ "name": "thien-khuyet-cong-cu", "private": true, "type": "module", "scripts": { "goi": "node goi.mjs", "xuat": "node xuat.mjs" }, "devDependencies": { "esbuild": "^0.25.0" } }
