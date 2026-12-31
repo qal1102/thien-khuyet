@@ -94,9 +94,10 @@
   /* mọi kết cục đều qua đây: cảnh kết, lời đoạn từng người, rồi chọn khép lại hay đi tiếp */
   function ketDoi2(ma, ten, ds, disan, hanKhep) {
     const l = L(), x = lh(), moi = !x.ket[ma]; x.ket[ma] = (x.ket[ma] || 0) + 1; l.ketMa = ma; l.ketTen = ten; M.ghiKe("Kết cục: " + ten + ".", 3); G.ghi("Kết cục: " + ten + "."); const s = l.su[l.su.length - 1]; if (s) s[4] = 1;
-    S().canh = { k: "thoai", ds: M.loiNoi(ds, 0), bg: "muagat" };
-    hang({ k: "ketmoi", ma, ten, moi, disan: disan || "" });
-    hang({ k: "chon", bg: "muagat", _x: 1, lon: 1, txt: "Chuyện của " + (l.dao || l.ten) + " tới đây có thể khép lại.", lua: [["Khép lại kiếp này", disan ? disan : "Nghe người đời kể lại, rồi sang kiếp mới", "kbKhep"]].concat(hanKhep ? [] : [["Ở lại, đi tiếp quyển đang dở", "Kết cục này đã ghi vào sổ", "kbO"]]) });
+    const kbId = String(ma || "").split(":")[0], nenKet = (KB[kbId] && KB[kbId].mo && KB[kbId].mo.bg) || "muagat";
+    S().canh = { k: "thoai", ds: M.loiNoi(ds, 0), bg: nenKet };
+    hang({ k: "ketmoi", ma, ten, moi, disan: disan || "", bg: nenKet });
+    hang({ k: "chon", bg: nenKet, _x: 1, lon: 1, txt: "Chuyện của " + (l.dao || l.ten) + " tới đây có thể khép lại.", lua: [["Khép lại kiếp này", disan ? disan : "Nghe người đời kể lại, rồi sang kiếp mới", "kbKhep"]].concat(hanKhep ? [] : [["Ở lại, đi tiếp quyển đang dở", "Kết cục này đã ghi vào sổ", "kbO"]]) });
     return S().canh;
   }
   H.ketDoi2 = ketDoi2;

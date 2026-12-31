@@ -70,7 +70,7 @@
     an: 1 /* không rút ngẫu nhiên: chỉ có khi đi ngược cầu */,
     ten: "Trọng sinh về kiếp trước", goi: "Đi ngược cầu", truc: ["Ra tay trước", "Cho cơ hội"],
     luat: "Đây là chính kiếp ngươi vừa sống, từ đầu. Vẫn những người ấy, họ chưa làm gì cả. Ngươi thì nhớ hết.",
-    mo: { x: "Hôm nay {B} sẽ vấp ở bậc thềm thứ ba, làm đổ nửa bát cháo, rồi chửi cái bậc thềm. Ngươi ngồi chờ.\n\n{B} vấp ở bậc thềm thứ ba. Đổ nửa bát cháo. Chửi cái bậc thềm.\n\nVậy là không phải mơ. Ngươi đã chết một lần rồi, và mọi người quanh đây thì chưa." },
+    mo: { bg: "kb_nghichdong", x: "Hôm nay {B} sẽ vấp ở bậc thềm thứ ba, làm đổ nửa bát cháo, rồi chửi cái bậc thềm. Ngươi ngồi chờ.\n\n{B} vấp ở bậc thềm thứ ba. Đổ nửa bát cháo. Chửi cái bậc thềm.\n\nVậy là không phải mơ. Ngươi đã chết một lần rồi, và mọi người quanh đây thì chưa." },
     get hoi() { return dung().hoi; },
     cuoi: { get r() { return dung().r; }, t: "Ngày ấy", o: ["nui", "quan", "di", "sao", "mo"], get x() { return dung().x; }, l: [
       ["Ra tay. Lần này người nằm xuống không phải ta", "Thắng thì qua được ngày ấy", "qua", (v) => v <= 2, 1],
