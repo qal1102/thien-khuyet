@@ -66,17 +66,19 @@
   const danh = (k) => lk()[k];
   const itDung = (a, sm) => { const s = danh(sm); let m = 1e9; a.forEach((x, i) => { m = Math.min(m, s[i] === undefined ? -1 : s[i]); }); const c = a.map((x, i) => i).filter((i) => (s[i] === undefined ? -1 : s[i]) === m); return pick(c); };
   const NEN = { tron: "tra", kiem: "vankiem", dan: "pho", san: "tra", thuoc: "lang", bac: "pho", thanh: "mo", ho: "rung", ve: "tra", quantai: "co" }, nen = (k) => NEN[k] || (W.nenDay ? W.nenDay() : undefined);
+  H.NEN = NEN; H.loi = loi; H.trongNha = () => trongNha(); H.luaTu = (ds, p, fn, dau) => luaTu(ds, p, fn, dau); H.ketQua = (p, x) => ketQua(p, x); H.itDung = (a, sm) => itDung(a, sm);
   const luaTu = (ds, p, fn, dau) => ds.map((x, i) => { const g = tien(x[3]); return [chu(x[0], p), chu(x[1], p) + (g ? (x[1] ? ", " : "") + "mất " + so(g) : ""), fn, dau.concat([i]), g && L().lt < g ? 1 : 0]; });
   const HOI = { 1: "hồi hai", 2: "hồi cuối" };
   H.canh = function (p) {
     const c = co(p); if (!c) return null; const s = lk(); p.gapT = p.gapT === undefined ? T().thang : p.gapT; s.cho = L().luot + ri(3, 6);
     if (c === "duong") { const i = itDung(DUONG, "dg"), d = DUONG[i]; s.dg[i] = L().luot; s.du[p.id] = 1; return { k: "chon", vi: "Trên đường", ai: "ng:" + p.id, bg: W.nenDay ? W.nenDay() : undefined, txt: chu(d.x, p), lua: luaTu(d.l, p, "lkDuong", [p.id, i]).concat([["Chào rồi đi", "", "lkDuong", [p.id, i, 9], 0]]) }; }
     const q = s.p[p.id], d = LK[p.lk], h = "abc"[q.h], o = { k: "chon", vi: d.ten + (HOI[q.h] ? ", " + HOI[q.h] : ""), ai: "ng:" + p.id, bg: nen(p.lk), txt: chu(d[h].x, p) };
-    if (q.h < 2) return Object.assign(o, { lua: luaTu(d[h].l, p, "lkChon", [p.id, q.h]) });
+    if (q.h < 2) return Object.assign(o, { lua: luaTu(d[h].l, p, "lkChon", [p.id, q.h]).concat([["Để sau", "Lúc khác nói tiếp", "lkSau", [p.id, q.h], 0]]) });
     const l = L(), qh = W.qh(p), ta = p.gt === "f" ? "nàng" : "hắn", day = nha().length >= CHO(), n = NGHE[ngheCua(p)], lua = [["Mời " + ta + " về ở cùng", day ? "Nhà chật rồi, " + nha().length + " người" : n.ten + ": " + n.mo.toLowerCase(), "lkCuoi", [p.id, "moi"], day ? 1 : 0]];
     if (!p.vc && !l.lu.includes(p.id) && (q.tu || 0) < 2) lua.push(["Nói lòng mình", tiLe(p) >= 75 ? "Ánh mắt ấy, chắc là hiểu rồi" : tiLe(p) >= 45 ? "Có thể " + ta + " cũng nghĩ thế" : "Chưa chắc " + ta + " nghĩ giống mình", "lkCuoi", [p.id, "long"], 0]);
     if (!p.nghia) lua.push(["Kết nghĩa", qh < 55 ? "Chưa thân tới mức ấy" : "Công, máu +3%, có nạn cùng chịu", "lkCuoi", [p.id, "nghia"], qh < 55 ? 1 : 0]);
-    lua.push(["Tiễn " + ta + " một đoạn", "Đường ai nấy đi, còn gặp lại", "lkCuoi", [p.id, "di"], 0]); return Object.assign(o, { lua });
+    lua.push(["Tiễn " + ta + " một đoạn", "Đường ai nấy đi, còn gặp lại", "lkCuoi", [p.id, "di"], 0]);
+    lua.push(["Để ta nghĩ thêm", "Chưa vội quyết", "lkCuoi", [p.id, "sau"], 0]); return Object.assign(o, { lua });
   };
   const tiLe = (p) => Math.round(kep((W.qh(p) - 30) * 1.5 - (L().lu.length > 1 ? 6 * (L().lu.length - 1) : 0), 8, 96)); H.tiLe = tiLe;
   const mo = (p) => { const c = H.canh(p); if (c) S().canh = c; return c; }; H.mo = mo;
@@ -97,8 +99,10 @@
   function ra(p) { const s = lk(); s.nha = s.nha.filter((x) => x !== p.id); delete p.cung; p.di = 0; const n = W.noiDay && W.noiDay(); if (n && !T().bc) p.o = n.id; }
   H.vao = vao; H.ra = ra;
   const FAIL = ["{P} im lặng rất lâu. \"Ta nghe rồi,\" {H} nói. \"Cho ta ít thời gian.\" Rồi {H} đi, đi chậm hơn mọi khi.", "{P} cười, cười hơi gượng. \"Ngươi say à?\" Trên bàn chỉ có trà. {H1} cũng nhìn thấy trên bàn chỉ có trà.", "\"Đừng nói lúc này.\" {P} quay mặt đi. \"Lúc này mà nói thì ta gật mất.\" Đi rồi, ngươi mới nghĩ ra câu ấy nghĩa là gì."];
+  G.lkSau = (id, h) => { const p = W.ngId(id), s = lk(), q = p && s.p[id]; if (!p || !q || q.h !== h) return G.tiep(); q.den = L().luot + ri(3, 6); s.cho = L().luot + ri(3, 5); return kq(chu(pick(["{P} gật đầu, cất chuyện vào túi. \"Khi nào rảnh hãy nói tiếp.\"", "{P} cười khẽ. \"Ừ, không vội. Ta còn ở quanh đây.\""]), p), [["Chuyện này để sau", 1]], { ai: "ng:" + id }); };
   G.lkCuoi = (id, k) => {
-    const p = W.ngId(id), l = L(), q = p && lk().p[id]; if (!q || q.h !== 2) return G.tiep(); const d = LK[p.lk].c;
+    const p = W.ngId(id), l = L(), s = lk(), q = p && s.p[id]; if (!q || q.h !== 2) return G.tiep(); const d = LK[p.lk].c;
+    if (k === "sau") { q.den = l.luot + ri(3, 6); s.cho = l.luot + ri(3, 5); return kq(chu("{P} gật đầu, không giục ngươi. \"Nghĩ kỹ rồi hẵng trả lời.\"", p), [["Chuyện này để sau", 1]], { ai: "ng:" + id }); }
     if (k === "moi") { W.themQh(p, 12); vao(p); G.ghi(p.ten + " về ở cùng."); return kq(chu(d.moi, p), [[p.ten + " về ở cùng ngươi", 1], [NGHE[ngheCua(p)].mo, 1]], { ai: "ng:" + id }); }
     if (k === "nghia") { p.qh = Math.max(p.qh, 70); const r = f.ketNghia(id); if (!r) return G.tiep(); q.h = 3; return r; }
     if (k === "long") {
@@ -113,11 +117,12 @@
   /* ---------- trong nhà có người ---------- */
   const trongNha = () => { const l = L(), ids = new Set(lk().nha); l.lu.forEach((id) => { const p = W.ngId(id); if (song(p) && W.T().ng.includes(p)) ids.add(id); }); return [...ids].map((id) => W.ngId(id)).filter(song); };
   function chuyenNha() {
+    if (root.TKSC && root.TKSC.chuyenNha && root.TKSC.chuyenNha()) return true;
     const a = trongNha(); if (a.length < 2) return false; const s = lk(); s.nd = s.nd || {}; const p = pick(a), q = pick(a.filter((x) => x !== p)), i = itDung(NHA, "nd"), d = NHA[i]; s.nd[i] = L().luot; s.nhaL = L().luot + ri(14, 22);
-    S().hang.push({ k: "chon", vi: "Trong nhà", ai: "ng:" + p.id, bg: "phongtra", txt: chu(d[0], p, { A: p.ten, B2: q.ten }), lua: d[1].map((x, j) => [chu(x[0], p, { A: p.ten, B2: q.ten }), x[1], "lkNha", [i, j, p.id, q.id], 0]) }); return true;
+    S().hang.push({ k: "chon", vi: "Trong nhà", ai: "ng:" + p.id, bg: "tra", txt: chu(d[0], p, { A: p.ten, B2: q.ten }), lua: d[1].map((x, j) => [chu(x[0], p, { A: p.ten, B2: q.ten }), x[1], "lkNha", [i, j, p.id, q.id], 0]).concat([["Để sau", "Lúc khác phân xử", "lkNha", [i, 9, p.id, q.id], 0]]) }); return true;
   }
-  G.lkNha = (i, j, a, b) => { const x = NHA[i][1][j], p = W.ngId(a), q = W.ngId(b); if (!p || !q) return G.tiep(); const ch = W.ap(x[3]); W.themQh(p, x[4]); W.themQh(q, x[5]); return kq(chu(x[2], p, { A: p.ten, B2: q.ten }), ch, { ai: "ng:" + a }); };
-  const GOP = () => { const a = nha(), s = lk(), l = L(); if (!a.length) return; const p = pick(a); s.so.unshift([Math.floor(l.tuoi), NGHE[ngheCua(p)].lam(p)]); s.so.length = Math.min(6, s.so.length); p.qh = Math.min(150, p.qh + 1); a.forEach((x) => { if (x.lv < Math.min(tran(T())[1], lvTa() - 3) && may(45)) x.lv++; }); };
+  G.lkNha = (i, j, a, b) => { if (j === 9) { lk().nhaL = L().luot + ri(6, 10); return kq("Chuyện trong sân tạm gác lại. Cả hai vẫn làm việc của mình.", [], { ai: "ng:" + a }); } const x = NHA[i][1][j], p = W.ngId(a), q = W.ngId(b); if (!p || !q) return G.tiep(); const ch = W.ap(x[3]); W.themQh(p, x[4]); W.themQh(q, x[5]); return kq(chu(x[2], p, { A: p.ten, B2: q.ten }), ch, { ai: "ng:" + a }); };
+  const GOP = () => { const a = nha(), s = lk(), l = L(); if (!a.length) return; const p = pick(a); let loiGop = NGHE[ngheCua(p)].lam(p); if (root.TKSC && root.TKSC.gopThem) loiGop += root.TKSC.gopThem(a) || ""; s.so.unshift([Math.floor(l.tuoi), loiGop]); s.so.length = Math.min(6, s.so.length); p.qh = Math.min(150, p.qh + 1); a.forEach((x) => { if (x.lv < Math.min(tran(T())[1], lvTa() - 3) && may(45)) x.lv++; }); };
 
   /* ---------- đồng môn ---------- */
   const nutTong = () => { const l = L(), t = T(); return l.tong && t && t.noi.find((n) => n.tk === l.tong); };
@@ -151,16 +156,16 @@
     const l = L(), t = T(); if (!l || l.lyDo || !l.tgs || !t || t.bc || l.vtc) return; const s = lk();
     s.nha = s.nha.filter((id) => { const p = W.ngId(id); if (song(p)) { p.di = 1; return true; } if (p && !l.luMat?.includes(id) && S().hang.length < 6) S().hang.push({ k: "kq", bg: "muagat", txt: chu(pick(["Sáng ấy phòng {P} không mở cửa. Trên bàn còn một chén trà rót cho ngươi, đã nguội. Cả nhà ăn cơm im lặng, vẫn dọn thừa một cái bát.", "{P} đi lúc gần sáng, không gọi ai dậy. Đồ đạc xếp gọn, như người sắp đi xa mà không muốn phiền ai tiễn."]), p), ch: [[p.ten + " đã mất", 0]], lon: 1 }); return false; });
     if ((l.luot || 0) % 2 === 0) bu(); duTong(); if (l.luot >= s.gop) { s.gop = l.luot + ri(4, 7); GOP(); }
-    if (S().hang.length || S().canh || (l.nm && l.nm.b !== undefined && G.nmViec && G.nmViec()) || (l.kb && G.kbBan && G.kbBan())) return;
-    if (l.tm && l.luot >= s.son && baiSon()) { s.cho = l.luot + ri(3, 6); return; }
+    if (s.chuyenL === l.luot || S().hang.length || S().canh || (l.nm && l.nm.b !== undefined && G.nmViec && G.nmViec()) || (l.kb && G.kbBan && G.kbBan())) return;
+    if (l.tm && l.luot >= s.son && baiSon()) { s.chuyenL = l.luot; s.cho = l.luot + ri(3, 6); return; }
     if (l.luot < s.cho || !lon()) return;
     /* chuyện dở dang thì người ta tìm tới, khỏi phải đi tìm */
-    const xong = t.ng.filter((p) => song(p) && p.lk && s.p[p.id] && s.p[p.id].h > 0 && !oCung(p.id) && co(p) === "lk" && l.luot >= s.p[p.id].den); if (xong.length && may(62)) { const p = xong.sort((a, b) => s.p[a.id].den - s.p[b.id].den)[0], n = W.noiDay && W.noiDay(); if (n) p.o = n.id; const c = H.canh(p); if (c) { S().hang.push(c); return; } }
+    const xong = t.ng.filter((p) => song(p) && p.lk && s.p[p.id] && s.p[p.id].h > 0 && !oCung(p.id) && co(p) === "lk" && l.luot >= s.p[p.id].den); if (xong.length && may(62)) { const p = xong.sort((a, b) => s.p[a.id].den - s.p[b.id].den)[0], n = W.noiDay && W.noiDay(); if (n) p.o = n.id; const c = H.canh(p); if (c) { s.chuyenL = l.luot; S().hang.push(c); return; } }
     /* chưa vướng chuyện ai thì đường đời đưa một người tới */
     const dang = Object.keys(s.p).filter((id) => { const q = s.p[id]; return q.h > 0 && q.h < 3 && !q.het && song(W.ngId(id)) && W.qh(W.ngId(id)) > -5; }).length;
-    if (dang < 3 && may(dang ? 26 : 42)) { const p = t.ng.filter((q) => q.lk && s.p[q.id] && !s.p[q.id].h && co(q) === "lk").map((q) => { const n = W.noiId(q.o); return [q, n ? Math.hypot(n.x - t.x, n.y - t.y) : 9e9]; }).sort((a, b) => a[1] - b[1])[0]; if (p) { const n = W.noiDay && W.noiDay(); if (n) p[0].o = n.id; const c = H.canh(p[0]); if (c) { S().hang.push(c); return; } } }
-    if (l.luot >= s.nhaL && may(40) && chuyenNha()) { s.cho = l.luot + ri(3, 6); return; }
-    const n = nutTong(); if (n && may(30) && Math.hypot(n.x - t.x, n.y - t.y) < 140) { const c = H.tongCanh(); if (c) { S().hang.push(c); return; } }
+    if (dang < 3 && may(dang ? 26 : 42)) { const p = t.ng.filter((q) => q.lk && s.p[q.id] && !s.p[q.id].h && co(q) === "lk").map((q) => { const n = W.noiId(q.o); return [q, n ? Math.hypot(n.x - t.x, n.y - t.y) : 9e9]; }).sort((a, b) => a[1] - b[1])[0]; if (p) { const n = W.noiDay && W.noiDay(); if (n) p[0].o = n.id; const c = H.canh(p[0]); if (c) { s.chuyenL = l.luot; S().hang.push(c); return; } } }
+    if (l.luot >= s.nhaL && may(40) && chuyenNha()) { s.chuyenL = l.luot; s.cho = l.luot + ri(3, 6); return; }
+    const n = nutTong(); if (n && may(30) && Math.hypot(n.x - t.x, n.y - t.y) < 140) { const c = H.tongCanh(); if (c) { s.chuyenL = l.luot; S().hang.push(c); return; } }
   };
   H.nhip = nhip;
   const l0 = G.luot; G.luot = function () { const r = l0.apply(this, arguments); try { nhip(); } catch (e) { loi(e); } return r; };
@@ -172,7 +177,7 @@
   W.canhTok = function (k) { try { if (k && k.k === "ng" && !k.duoi) { const p = W.ngId(k.ng); if (p && co(p)) { const c = H.canh(p); if (c) { W.xoaTok(k.id); const n = W.noiDay && W.noiDay(); void n; S().canh = c; return c; } } } } catch (e) { loi(e); } return ct0.apply(this, arguments); };
   /* tới một nơi mà người có chuyện đang ở đó */
   const di0 = W.di;
-  W.di = function () { const r = di0.apply(this, arguments); try { const l = L(), t = T(), n = W.noiDay && W.noiDay(); if (r && !r.loi && l && !l.lyDo && t && !t.bc && n && !l.vtc && l.lk && l.luot >= l.lk.cho && !S().canh && !S().hang.length && !(l.nm && l.nm.b !== undefined && G.nmViec && G.nmViec())) { const a = W.ngO(n).filter((p) => co(p)); const u = a.filter((p) => p.lk); if (a.length && may(u.length ? 74 : 20)) { const c = H.canh(pick(u.length ? u : a)); if (c) S().canh = c; } } } catch (e) { loi(e); } return r; };
+  W.di = function () { const r = di0.apply(this, arguments); try { const l = L(), t = T(), n = W.noiDay && W.noiDay(); if (r && !r.loi && l && !l.lyDo && t && !t.bc && n && !l.vtc && l.lk && l.lk.chuyenL !== l.luot && l.luot >= l.lk.cho && !S().canh && !S().hang.length && !(l.nm && l.nm.b !== undefined && G.nmViec && G.nmViec())) { const a = W.ngO(n).filter((p) => co(p)); const u = a.filter((p) => p.lk); if (a.length && may(u.length ? 74 : 20)) { const c = H.canh(pick(u.length ? u : a)); if (c) { l.lk.chuyenL = l.luot; S().canh = c; } } } } catch (e) { loi(e); } return r; };
 
   /* người nào đang đi giữa hai nơi này: bản đồ dùng để cho đi lại thật */
   H.raDuong = (dang) => { const t = T(), s = lk(); if (!lon()) return null; const a = t.ng.filter((p) => song(p) && !p.phe && !p.chu && !p.di && p.tu >= 18 && p.tu < 60 && !dang.includes(p.id) && W.qh(p) > -20 && (!W.coHinh || W.coHinh(p))); if (!a.length) return null; const gan = a.filter((p) => { const n = W.noiId(p.o); return n && Math.hypot(n.x - t.x, n.y - t.y) < 760; }); if (gan.length > 3) a.splice(0, a.length, ...gan); const u = a.filter((p) => (p.lk && s.p[p.id] && co(p)) || W.qh(p) >= 20); const p = u.length && Math.random() < 0.55 ? u[Math.floor(Math.random() * u.length)] : a[Math.floor(Math.random() * a.length)]; return p.id; };
