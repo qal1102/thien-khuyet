@@ -67,7 +67,7 @@
           if (may((K.tau + K.tauR * l.r) * (yeu ? 1 : 0.12))) {
             G.matMenh("tẩu hoả nhập ma");
             if (S().canh && S().canh.k === "het") return S().canh;
-            return kq("Chân khí chạy ngược, đâm thẳng vào tâm mạch. Ngươi phun ra một ngụm máu đen, ngất đi ba ngày. Tẩu hoả nhập ma.", ch.concat([["Mất một mệnh hồn", 0]]));
+            return kq("Chân khí chạy ngược, đâm thẳng vào tâm mạch. Ngươi phun ra một ngụm máu đen, ngất đi ba ngày. Tẩu hoả nhập ma.", ch.concat([["Mất một mệnh hồn", 0]]), { bg: "thatbai" });
           }
           return kq(
             pick([
@@ -79,6 +79,7 @@
               Math.round(p) +
               "%.",
             ch,
+            { bg: "thatbai" },
           );
         }
         v17().bc = l.r;
