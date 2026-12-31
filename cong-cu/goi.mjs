@@ -4,7 +4,7 @@
 import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url"; import * as es from "esbuild";
 process.chdir(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "game"));
 const DS = {
-  "goi1.js": "data truyen giao engine chuyen gioi gioi2 vanlinh thienha tongmon giatoc nhanqua vui vui2 vui3 vui4 vui5 vui6 vui7 vui8 vui9 vui10 vui11 vui12 vui13 vui14 vui15 vui16 vui17 vui18 vui19 vui20 nhapmon chuyendai nhip cuc daitran luatgioi daoan vantuong chiendia quyen machchinh bantay nghich luanhoi kichban duongdi thegioi vatdata vathinh vatthe kiepnan dongkiep langdata langkhach",
+  "goi1.js": "data truyen giao engine chuyen gioi gioi2 vanlinh thienha tongmon giatoc nhanqua vui vui2 vui3 vui4 vui5 vui6 vui7 vui8 vui9 vui10 vui11 vui12 vui13 vui14 vui15 vui16 vui17 vui18 vui19 vui20 nhapmon chuyendai nhip cuc daitran luatgioi daoan vantuong chiendia quyen machchinh bantay nghich luanhoi kichban duongdi thegioi vatdata vathinh vatthe kiepnan dongkiep langdata langkhach songchung",
   "goi2.js": "am luutru loivan giaodien nhanmach tiengtam linhcan machui gon tonhanqua giaokeo phamnhan ui",
 };
 for (const f in DS) {
