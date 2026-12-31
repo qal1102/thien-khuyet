@@ -95,7 +95,7 @@
         hang({
           k: "kq",
           ai: ai(c),
-          bg: "muagat",
+          bg: "tang",
           txt:
             c.tuoi > 90
               ? c.ten + " nằm trên giường, tóc bạc trắng, nắm tay ngươi, tay ngươi vẫn trẻ. \"Cha mẹ đừng buồn. Con sống đủ rồi.\" Ngươi ngồi đó tới khi trời sáng."
@@ -389,7 +389,7 @@
         G.ghi(x.ten + " chết dưới tay ma tu.");
         nk(x.ten + " chết, ngươi tới muộn.");
         (l.giaThu = l.giaThu || []).push({ ten: x.ten, lv });
-        return G.kq("Ngươi tới muộn một khắc. Thứ còn lại là chiếc vòng tay ngươi tặng nó năm sáu tuổi. Ma đạo nợ nhà họ " + ho() + " một mạng.", [[x.ten + " qua đời", 0], ["Nợ máu với ma đạo", 0]], { ai: ai(x), bg: "muagat" });
+        return G.kq("Ngươi tới muộn một khắc. Thứ còn lại là chiếc vòng tay ngươi tặng nó năm sáu tuổi. Ma đạo nợ nhà họ " + ho() + " một mạng.", [[x.ten + " qua đời", 0], ["Nợ máu với ma đạo", 0]], { ai: ai(x), bg: "tang" });
       }
       l.mau = Math.min(l.mau, 0.35);
       return G.kq("Ngươi đánh tới kiệt sức, cướp được " + x.ten + " ra nhưng mang thương nặng.", [[x.ten + " an toàn", 1], ["Ngươi trọng thương", 0]], { ai: ai(x), bg: "vankiem" });
