@@ -908,3 +908,50 @@ button.tpc:active{transform:scale(.98)}
 .qdi.qco svg{animation:none}
 #ban.nghi *{animation-play-state:paused!important}
 #dangmo{margin:auto;padding:0 24px;font:italic 20px/1.4 var(--but,serif);color:#d9b876;opacity:.85}
+
+/* tơ nhân quả */
+.tnq-dinh{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:6px;background:rgba(236,228,211,.05);box-shadow:inset 0 0 0 1px var(--vien);margin-bottom:10px}
+.tnq-dinh>div{flex:1;min-width:0;line-height:1.25}
+.tnq-dinh small{display:block;font-size:12.5px;color:var(--giay2)}
+.tnq-dinh b{font-size:15px;color:var(--giay)}
+.tnq-dinh button{flex:none}
+.tnq-ban{position:relative;width:100%;aspect-ratio:340/304;margin:4px 0 8px;border-radius:8px;background:radial-gradient(circle at 50% 50%,rgba(229,191,92,.09),rgba(12,16,15,.4) 68%);box-shadow:inset 0 0 0 1px rgba(236,228,211,.1);overflow:hidden}
+.tnq-ban svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tnq-soi{opacity:.78;transform-origin:170px 152px}
+.tnq-soi.tnq-chon{opacity:1}
+.tnq-giua{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;pointer-events:none;z-index:2}
+.tnq-giua .ava{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px #e5bf5c,0 0 14px rgba(229,191,92,.35)}
+.tnq-giua span{font:700 13px/1 var(--chu);color:#f0d9a4;text-shadow:0 1px 4px #000}
+.tnq-nut{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;padding:2px;z-index:3;text-align:center}
+.tnq-nut .ava{width:30px;height:30px;border-radius:50%;box-shadow:0 0 0 2px var(--m),0 2px 6px rgba(0,0,0,.6);background:#1b2220}
+.tnq-nut b{max-width:74px;font:500 11.5px/1.15 var(--chu);color:var(--giay);background:rgba(12,16,15,.82);padding:1px 4px;border-radius:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tnq-nut.tnq-chon .ava,.tnq-nut.tnq-chon .tnq-cham-to{transform:scale(1.18);box-shadow:0 0 0 2.5px #fff,0 0 10px var(--m)}
+.tnq-nut.tnq-chon b{color:#ffe9b8}
+.tnq-cham-to{display:inline-block;width:18px;height:18px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 35%,#fff 0,var(--m) 48%,rgba(0,0,0,.65) 100%);box-shadow:0 0 0 1.5px var(--m)}
+.tnq-nut .tnq-cham-to{width:24px;height:24px}
+@keyframes tnqRung{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:1}30%{transform:translate(calc(-50% - 1.5px),calc(-50% + 1px)) scale(1.04);opacity:.82}70%{transform:translate(calc(-50% + 1.5px),calc(-50% - 1px)) scale(1.04);opacity:.92}}
+@keyframes tnqSoiRung{0%,100%{transform:translate3d(0,0,0);opacity:.95}50%{transform:translate3d(1px,-1px,0);opacity:.58}}
+.tnq-nut.tnq-rung{animation:tnqRung .65s ease-in-out infinite}
+.tnq-soi.tnq-rung{animation:tnqSoiRung .6s ease-in-out infinite}
+.tnq-cg{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;color:var(--giay2);margin:2px 0 10px}
+.tnq-cg span{display:inline-flex;align-items:center;gap:5px}
+.tnq-cg i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.tnq-hop{padding:11px 13px;border-radius:6px;background:rgba(236,228,211,.05);box-shadow:inset 0 0 0 1px var(--vien);margin-bottom:10px}
+.tnq-hop.tnq-m-vang{box-shadow:inset 0 0 0 1px rgba(229,191,92,.4)}
+.tnq-hop.tnq-m-do{box-shadow:inset 0 0 0 1px rgba(224,90,70,.45)}
+.tnq-hop h3{margin:2px 0 4px;font:700 19px/1.2 var(--but);color:var(--giay)}
+.tnq-hop p{margin:0 0 10px;font-size:15.5px;line-height:1.45}
+.tnq-dau{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px}
+.tnq-dau small{font-size:12.5px;color:var(--giay2)}
+.tnq-loai{font-size:12.5px;font-weight:700;color:var(--m)}
+.tnq-hanh{gap:8px}.tnq-hanh button{flex:1;justify-content:center;text-align:center}
+.tnq-phu{gap:8px;margin-top:6px}.tnq-phu .nut{margin:0}
+.tnq-hang{gap:10px}
+.tnq-tip{font-size:13px;margin:8px 0 0;color:var(--tro)}
+.tnq-mo{position:relative;color:#e8c887}
+.tnq-mo svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.tnq-mo circle{fill:currentColor;stroke:none}
+.tnq-cham{position:absolute;right:5px;top:5px;width:7px;height:7px;border-radius:50%;background:#e05a46;animation:tnqSoiRung .9s ease-in-out infinite}
+.tnq-loi{margin-bottom:10px}
+.tnq-loi .tnq-nong{box-shadow:inset 0 0 0 1.5px rgba(224,90,70,.6)}
+@media(prefers-reduced-motion:reduce){.tnq-nut.tnq-rung,.tnq-soi.tnq-rung,.tnq-cham{animation:none!important}}
