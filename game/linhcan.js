@@ -82,8 +82,17 @@
     const than0 = TO.than;
     TO.than = (...a) => {
       const r = than0(...a), L = S().L; if (!L) return r; G.chuanLc();
+      const extraAn = (L.tinVat && G.tenTinVat ? '<p class="gt">Tín vật mang theo: <b>' + esc(G.tenTinVat(L.tinVat)) + '</b></p>' : '') + '<p class="gt">Ngộ tính: <b>' + (L.ngoTinh || 8) + '</b></p>';
+      const hiddenHtml = '<h3>Căn cốt & Linh căn</h3><div class="tlb nho2"><p><b>??? — Chưa thức tỉnh</b></p><p class="gt">Chưa trắc linh — cần gặp cơ duyên, đại năng chỉ điểm, hoặc bước lên Đài Trắc Linh mới rõ linh căn &amp; thể chất thật sự.</p>' + extraAn + '</div>';
+      const reTp = /<h3>Thiên phú<\/h3><div class="ds">[\s\S]*?<\/div>(?=<h3>|<p>|$)/;
+      if (L.loCan === 0) {
+        r[1] = r[1].includes("§TP§") ? r[1].replace("§TP§", hiddenHtml) : r[1].replace(reTp, hiddenHtml);
+        return r;
+      }
       const tp = G.xepTp(L.tp.filter((k) => D.TP[k]));
-      r[1] = r[1].replace(/<h3>Thiên phú<\/h3><div class="ds">[\s\S]*?<\/div>(?=<h3>|<p>|$)/, "§") .replace("§", '<h3>Linh căn</h3><div class="tlb nho2" style="--m:' + mauLc() + ";--p:" + D.LCM[D.LC[L.lc].bac] + '"><h4>' + G.tenLc() + "<small>Bậc " + (D.LC[L.lc].bac + 1) + "/8</small></h4>" + heChip() + thuanBar() + duoc() + bangLc() + '</div><h3>Thiên phú</h3><div class="tpl nho2">' + tp.map((k) => { const t = D.TP[k], p = PH(t[1]); return '<div class="tpc p' + t[1] + '" style="--p:' + p[1] + '"><i class="ph">' + p[0] + "</i><b>" + esc(t[0]) + "</b><span>" + esc(t[3]) + "</span>" + (G.hopCan(k) ? "<em>Hợp linh căn</em>" : "") + "</div>"; }).join("") + "</div>");
+      const phuThem = (L.ngoTinh ? '<p class="gt">Ngộ tính: <b>' + L.ngoTinh + '</b>' + (L.tinVat && G.tenTinVat ? ' · Tín vật: <b>' + esc(G.tenTinVat(L.tinVat)) + '</b>' : '') + (L.truyenThua ? ' · Truyền thừa: <b>' + esc(L.truyenThua.ten) + '</b>' : '') + (L.suPhuAn ? ' · Sư phụ ẩn thế: <b>' + esc(L.suPhuAn.ten) + '</b>' : '') + '</p>' : '');
+      const fullHtml = '<h3>Linh căn</h3><div class="tlb nho2" style="--m:' + mauLc() + ";--p:" + D.LCM[D.LC[L.lc].bac] + '"><h4>' + G.tenLc() + "<small>Bậc " + (D.LC[L.lc].bac + 1) + "/8</small></h4>" + heChip() + thuanBar() + duoc() + phuThem + bangLc() + '</div><h3>Thiên phú</h3><div class="tpl nho2">' + tp.map((k) => { const t = D.TP[k], p = PH(t[1]); return '<div class="tpc p' + t[1] + '" style="--p:' + p[1] + '"><i class="ph">' + p[0] + "</i><b>" + esc(t[0]) + "</b><span>" + esc(t[3]) + "</span>" + (G.hopCan(k) ? "<em>Hợp linh căn</em>" : "") + "</div>"; }).join("") + "</div>";
+      r[1] = r[1].includes("§TP§") ? r[1].replace("§TP§", fullHtml) : r[1].replace(reTp, "§").replace("§", fullHtml);
       return r;
     };
   });

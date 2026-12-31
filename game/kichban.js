@@ -59,7 +59,7 @@
     co: coKb, o: () => hoiNay().o, ten: () => chu(hoiNay().t), nho: () => { const k = kb(), b = bo(); return k.i < b.hoi.length ? b.goi + ", hồi " + (k.i + 1) + "/" + (b.hoi.length + 1) : b.goi + ", hồi cuối"; },
     lam: () => {
       const k = kb(), b = bo(), h = hoiNay(), n = W.noiId(L().md.noi), cuoi = k.i >= b.hoi.length; if (n) n.th = 1;
-      const lua = cuoi ? h.l.map((x, i) => { const duoc = x[3](k.v), da = lh().ket[k.id + ":" + x[2]]; return [chu(x[0]), duoc ? x[1] + (x[4] ? ". Đánh: " + G.duBao(oCuoi())[0].toLowerCase() : "") : da ? x[1] : "Con đường này chưa mở. " + x[1], "kbCuoi", [i], duoc ? 0 : 1]; }) : h.l.map((x, i) => [chu(x[0]), x[1], "kbChon", [k.i, i]]);
+      const lua = cuoi ? h.l.map((x, i) => { const duoc = x[3](k.v), da = lh().ket[k.id + ":" + x[2]]; return [chu(x[0]), duoc ? chu(x[1]) + (x[4] ? ". Đánh: " + G.duBao(oCuoi())[0].toLowerCase() : "") : da ? chu(x[1]) : "Con đường này chưa mở. " + chu(x[1]), "kbCuoi", [i], duoc ? 0 : 1]; }) : h.l.map((x, i) => [chu(x[0]), chu(x[1]), "kbChon", [k.i, i]]);
       if (cuoi) lua.push(["Chưa phải lúc", "Để tới cảnh giới sau", "kbHoan"]);
       const c = { k: "chon", bg: h.bg || (n ? (C.LOAI[n.k] || [])[3] : "nui"), ten: chu(h.t), txt: gioi(chu(h.x, n)), lua, vang: b.ten }; if (h.ai) c.ai = h.ai; if (h.anh) c.anh = h.anh; return (S().canh = c);
     },

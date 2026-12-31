@@ -1032,3 +1032,15 @@ button.tpc:active{transform:scale(.98)}
 .pn-note{padding:10px 12px;margin:0 0 10px;border-left:2px solid #d9b36c;background:rgba(217,179,108,.12);font-size:14.5px;line-height:1.45;color:#f4e6c8;border-radius:0 6px 6px 0;text-align:left}
 .pn-dau{margin:0 0 10px;font-size:14px;color:#cfe0c2}
 @media(prefers-reduced-motion:reduce){.pn-thanh i{transition:none!important}}
+
+/* Thiên Khuyết 2.0: chân dung <img> sạch, Sơn Hà Đồ 5 tầng, bảng tu luyện 4 chỉ số */
+.nv img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:0;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 99%);mask-image:linear-gradient(180deg,#000 72%,transparent 99%)}
+.ava{background-size:cover!important;background-position:center 22%!important}
+.tl-cs4{grid-template-columns:repeat(4,1fr)!important}
+.sh-list{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.sh-tang{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:9px;background:rgba(16,22,26,.72);border:1px solid rgba(255,255,255,.08);border-left:3px solid var(--m,#7fce7c)}
+.sh-tang.cur{background:rgba(36,48,52,.92);border-color:var(--m,#ffe27a)}
+.sh-tang b{display:block;font-size:13.5px;color:#ece4d3}
+.sh-tang small{display:block;font-size:11.5px;color:#b2bdb8}
+.sh-pin{cursor:pointer}
+.sh-pin:hover circle{stroke:#ffe27a;stroke-width:2}
