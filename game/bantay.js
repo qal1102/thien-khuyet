@@ -9,7 +9,7 @@
   KB.hethong = {
     ten: "Hệ thống ràng buộc", goi: "Hệ thống", truc: ["Cãi lời", "Nghe lời"],
     luat: "Hệ thống giao nhiệm vụ, làm xong có thưởng. Nó hỗn, và nó giấu ngươi một chuyện.",
-    mo: { x: "Ngươi trượt chân, đập đầu vào bậc đá. Trong cơn choáng có tiếng kêu rất trong, như ai gõ thìa vào bát.\n\n\"Đinh! Đã ràng buộc với ký chủ số chín, ba nghìn sáu trăm mười tám. Đang quét tư chất... Ôi trời.\" Im lặng một lúc. \"Thôi, lỡ rồi. Ký chủ đừng chết nhanh quá, ta mất điểm thi đua.\"" },
+    mo: { bg: "kb_hethong", x: "Ngươi trượt chân, đập đầu vào bậc đá. Trong cơn choáng có tiếng kêu rất trong, như ai gõ thìa vào bát.\n\n\"Đinh! Đã ràng buộc với ký chủ số chín, ba nghìn sáu trăm mười tám. Đang quét tư chất... Ôi trời.\" Im lặng một lúc. \"Thôi, lỡ rồi. Ký chủ đừng chết nhanh quá, ta mất điểm thi đua.\"" },
     hoi: [
       { r: 1, t: "Nhiệm vụ không ai muốn nhận", o: ["thanh", "tran", "tong"], x: "\"Đinh! Nhiệm vụ bắt buộc: lấy viên đan trong túi {B}. Thưởng ba mươi phần tu vi. Từ chối: phạt.\" {B} đang ngủ gật bên cạnh, viên đan ấy là quà của mẹ. \"Ký chủ đừng nhìn ta. Ta chỉ đọc lên thôi, ai viết ra thì ta cũng không biết.\"", l: [
         ["Lấy", "Tu vi, thưởng của hệ thống", "Tay ngươi rất nhẹ. Tiếng đinh vang lên, vui tai một cách đáng ghét. Sáng ra {B} lục tung cả phòng, rồi ngồi thụp xuống, không nói gì.", "xp+60 lt+80", 2],
@@ -38,7 +38,7 @@
   KB.trungsinh = {
     ten: "Đại Đế trọng sinh", goi: "Ký ức Đại Đế", truc: ["Ra tay trước", "Cho cơ hội"],
     luat: "Ngươi từng là Đại Đế, chết dưới tay ba người thân nhất. Nay sống lại từ đầu, còn họ thì chưa làm gì cả.",
-    mo: { x: "Ngươi ngủ gật, rồi giật mình tỉnh dậy với một câu còn trên môi: \"Trẫm chết rồi sao?\"\n\nBảy nghìn năm ùa về cùng lúc. Ngai vàng, tuyết, một thanh kiếm từ sau lưng đâm tới. Ba bàn tay cùng cầm thanh kiếm ấy. Ngươi nhớ rõ cả ba khuôn mặt. Một trong ba đang ngồi ngay cạnh ngươi, chia cho ngươi nửa cái bánh: {B}." },
+    mo: { bg: "kb_trungsinh", x: "Ngươi ngủ gật, rồi giật mình tỉnh dậy với một câu còn trên môi: \"Trẫm chết rồi sao?\"\n\nBảy nghìn năm ùa về cùng lúc. Ngai vàng, tuyết, một thanh kiếm từ sau lưng đâm tới. Ba bàn tay cùng cầm thanh kiếm ấy. Ngươi nhớ rõ cả ba khuôn mặt. Một trong ba đang ngồi ngay cạnh ngươi, chia cho ngươi nửa cái bánh: {B}." },
     hoi: [
       { r: 1, t: "Cái tên thứ nhất", o: ["nui", "quan", "tran", "an"], x: "Đường núi hẹp, một bên là vực. {B} đi phía trước, vừa đi vừa kể chuyện cười, không hề quay lại. Kiếp trước chính người này mở cửa cung cho quân phản loạn. Kiếp này mới học được cách buộc dây giày cho chặt. Chỉ cần một cái đẩy.", l: [
         ["Đẩy", "Trừ hoạ từ sớm. Tu vi", "Không có tiếng kêu, chỉ có một câu chuyện cười kể dở. Đêm ấy ngươi ngồi nghĩ mãi xem đoạn cuối của nó là gì.", "xp+70 acdanh+4", -3],
@@ -68,7 +68,7 @@
   KB.phevat = {
     ten: "Bị từ hôn, phế vật nghịch tập", goi: "Hẹn ba năm", truc: ["Hận", "Buông"],
     luat: "Bị cả thành cười. Mỗi lần bị đánh ngã, ngươi đứng dậy mạnh hơn. Ba năm sau có một cái hẹn.",
-    mo: { x: "Người nhà họ Tô mang hôn thư tới giữa lúc đông người nhất. Tô Khuynh Thành đứng sau lưng cha, mắt nhìn xuống đất. \"Khuynh Thành sắp vào nội môn. Hôn ước này, coi như trẻ con đùa.\" Một bình đan đặt lên bàn, gọi là đền bù. Có người bật cười, rồi cả sân cùng cười.\n\nNgươi cầm bút, viết xuống mặt sau tờ hôn thư bốn chữ: ba năm, ta tới.", ai: "khuynhthanh", bg: "sonmon" },
+    mo: { x: "Người nhà họ Tô mang hôn thư tới giữa lúc đông người nhất. Tô Khuynh Thành đứng sau lưng cha, mắt nhìn xuống đất. \"Khuynh Thành sắp vào nội môn. Hôn ước này, coi như trẻ con đùa.\" Một bình đan đặt lên bàn, gọi là đền bù. Có người bật cười, rồi cả sân cùng cười.\n\nNgươi cầm bút, viết xuống mặt sau tờ hôn thư bốn chữ: ba năm, ta tới.", ai: "khuynhthanh", bg: "kb_phevat" },
     hoi: [
       { r: 1, t: "Đúng hẹn", o: ["gia", "thanh"], x: "Ba năm. Cổng nhà họ Tô sơn lại rồi, đỏ chói. Người gác cổng năm xưa từng cười to nhất, giờ tay run tới mức không tra nổi then cửa. Tô Khuynh Thành ra đón, trong tay là thanh kiếm đã tuốt vỏ. \"Ta chờ ngươi từ sáng.\"", ai: "khuynhthanh", l: [
         ["Đánh cho cả nhà họ Tô nhìn thấy", "Danh vọng, hả giận", "Mười chiêu, kiếm nàng gãy. Ngươi đặt bình đan năm ấy xuống trước mặt cha nàng, nắp chưa từng mở. Không ai cười nữa. Ngươi chờ mãi mà không thấy sướng như vẫn tưởng.", "danhvong+15 ql:khuynhthanh-10 xp+40", -2],
@@ -98,7 +98,7 @@
   KB.laogia = {
     ten: "Lão gia gia trong nhẫn", goi: "Lão trong nhẫn", truc: ["Nghi", "Tin"],
     luat: "Mỗi trận gọi lão ra tay được một lần. Lão dạy thật, thương thật. Nhưng lão cần một thân thể.",
-    mo: { x: "Ngươi nhặt được một chiếc nhẫn đồng dưới đáy chum gạo, đeo vào thì không tháo ra được nữa. Nửa đêm, có người ho.\n\n\"Đừng la. Lão phu ngủ hơi lâu.\" Giọng lão khàn, nhưng ấm. \"Tên lão à? Quên mất rồi. Hình như người ta gọi lão là {K}. Cầm lại cái chổi cho đúng cách đi, đứa nào dạy ngươi thế kia?\"" },
+    mo: { bg: "kb_laogia", x: "Ngươi nhặt được một chiếc nhẫn đồng dưới đáy chum gạo, đeo vào thì không tháo ra được nữa. Nửa đêm, có người ho.\n\n\"Đừng la. Lão phu ngủ hơi lâu.\" Giọng lão khàn, nhưng ấm. \"Tên lão à? Quên mất rồi. Hình như người ta gọi lão là {K}. Cầm lại cái chổi cho đúng cách đi, đứa nào dạy ngươi thế kia?\"" },
     hoi: [
       { r: 1, t: "Bài học đầu tiên", o: ["nui", "linh", "an", "duoc"], x: "\"Ngồi xuống nước.\" Suối tháng chạp, đá đóng băng. Lão bắt ngươi ngồi từ sáng tới tối, tối đến lại tự mắng mình: \"Hồi xưa có đứa cũng ngồi thế này. Lão nói một canh giờ, nó ngồi ba canh giờ.\" Lão im một lúc. \"Rồi sau đó lão không gặp lại nó nữa.\"", l: [
         ["Ngồi thêm hai canh giờ", "Cho bằng người ta", "Lúc bước ra, môi ngươi tím ngắt, nhưng kinh mạch thông như vừa có người quét sạch. Trong nhẫn có tiếng sụt sịt. \"Lạnh quá nên lão chảy nước mũi thôi.\"", "xp+60 hp+4", 2],
@@ -128,7 +128,7 @@
   KB.thonphe = {
     ten: "Thôn Thiên Ma Thể", goi: "Cơn đói", truc: ["Ăn", "Nhịn"],
     luat: "Hạ ai thì nuốt được sức của kẻ ấy. Nuốt cả ký ức. Càng nuốt càng đói.",
-    mo: { x: "Đó là một con chuột linh, to bằng bàn tay, chết ngay dưới chân ngươi. Ngươi cúi xuống định vứt nó đi. Lúc đứng lên thì trong tay chẳng còn gì cả, còn trong đầu ngươi có thêm một thứ: đường hầm dưới bếp, mùi phô mai, nỗi sợ mèo.\n\nBụng ngươi sôi lên một tiếng. Chưa bao giờ ngươi biết thế nào là đói." },
+    mo: { bg: "kb_thonphe", x: "Đó là một con chuột linh, to bằng bàn tay, chết ngay dưới chân ngươi. Ngươi cúi xuống định vứt nó đi. Lúc đứng lên thì trong tay chẳng còn gì cả, còn trong đầu ngươi có thêm một thứ: đường hầm dưới bếp, mùi phô mai, nỗi sợ mèo.\n\nBụng ngươi sôi lên một tiếng. Chưa bao giờ ngươi biết thế nào là đói." },
     hoi: [
       { r: 1, t: "Bữa đầu tiên có tên", o: ["sao", "nui", "quan"], x: "Tên cướp nằm dưới đất, còn thoi thóp. Hắn cướp của mười bảy nhà, chẳng ai khóc hắn đâu. Cơn đói trong ngươi ngồi dậy, rất ngoan, rất kiên nhẫn. Nó chỉ chờ ngươi gật đầu.", l: [
         ["Ăn", "Công kích, khí huyết", "Sức hắn chảy vào ngươi, nóng và mặn. Cùng với nó là một căn nhà lá, một người mẹ mù ngồi bậc cửa hỏi: con về đấy à. Ngươi đứng giữa đường, tự dưng muốn trả lời.", "atk+6 hp+6", -2],
@@ -158,7 +158,7 @@
   KB.khivan = {
     ten: "Khí vận chi tử", goi: "Vận may", truc: ["Hưởng", "Trả"],
     luat: "Ngã cũng nhặt được bí kíp, đồ rơi cao hơn một phẩm. Vận may ấy lấy từ đâu ra thì chưa ai nói.",
-    mo: { x: "Ngươi hắt hơi, trượt chân, rơi xuống vực, đáp trúng một đống rơm, trong đống rơm có một cuốn bí kíp, trong bí kíp kẹp một tấm ngân phiếu. Ngươi trèo lên, phủi áo. Trên đường về lại nhặt được thêm một thanh kiếm.\n\nCùng buổi chiều hôm ấy, {B} đi đúng con đường đó, bước đúng những bước chân đó, và gãy chân." },
+    mo: { bg: "kb_khivan", x: "Ngươi hắt hơi, trượt chân, rơi xuống vực, đáp trúng một đống rơm, trong đống rơm có một cuốn bí kíp, trong bí kíp kẹp một tấm ngân phiếu. Ngươi trèo lên, phủi áo. Trên đường về lại nhặt được thêm một thanh kiếm.\n\nCùng buổi chiều hôm ấy, {B} đi đúng con đường đó, bước đúng những bước chân đó, và gãy chân." },
     hoi: [
       { r: 1, t: "Chuyện nhỏ", o: ["quan", "tran", "cho"], x: "Ngươi gieo xúc xắc mười ván thì thắng cả mười. Ông chủ sòng cười méo xệch, ra sau nhà ngồi khóc. Ngươi để ý lần này là lần thứ năm: cứ mỗi lần ngươi nhặt được gì, thì trong vòng ba dặm lại có người đánh rơi đúng thứ ấy.", l: [
         ["Vui thì cứ chơi tiếp", "Linh thạch", "Hai mươi ván nữa. Túi nặng trĩu. Ra khỏi cửa, ngươi bước qua một người đang quỳ dưới đất tìm cái gì đó, tìm mãi.", "lt+260", -2],
@@ -184,7 +184,7 @@
   KB.binhnho = {
     ten: "Chiếc bình nhỏ", goi: "Bình nhỏ", truc: ["Lộ ra", "Giữ kín"],
     luat: "Đêm trăng, bình đọng một giọt nước xanh. Tưới vào cây thuốc thì một đêm bằng trăm năm. Đừng để ai biết.",
-    mo: { x: "Trong bụi rậm sau vườn thuốc có một cái bình nhỏ xíu, xanh như mắt mèo, nắp không mở được. Ngươi để nó trên bậu cửa sổ, rồi quên mất.\n\nĐêm rằm, trong bình đọng một giọt nước. Ngươi lỡ tay làm đổ lên chậu linh thảo héo. Sáng ra, chậu cây cao ngang ngực, hoa nở, tuổi thuốc ba trăm năm. Ngươi đóng cửa sổ lại, rất chậm, rất khẽ." },
+    mo: { bg: "kb_binhnho", x: "Trong bụi rậm sau vườn thuốc có một cái bình nhỏ xíu, xanh như mắt mèo, nắp không mở được. Ngươi để nó trên bậu cửa sổ, rồi quên mất.\n\nĐêm rằm, trong bình đọng một giọt nước. Ngươi lỡ tay làm đổ lên chậu linh thảo héo. Sáng ra, chậu cây cao ngang ngực, hoa nở, tuổi thuốc ba trăm năm. Ngươi đóng cửa sổ lại, rất chậm, rất khẽ." },
     hoi: [
       { r: 1, t: "Có người đếm thuốc", o: ["cho", "thanh", "tran"], x: "Ngươi bán thuốc ở chợ, mỗi lần một ít, mỗi lần một chỗ khác nhau, mỗi lần một bộ râu khác nhau. Hôm nay ông chủ tiệm nhìn gốc sâm trăm năm, rồi nhìn ngươi. \"Tháng trước có một người râu dài bán cho ta một gốc y như vậy. Rễ cũng cong về bên trái. Hai gốc này mọc cùng một luống.\"", l: [
         ["Thu sâm lại, đi ngay, từ nay không bán ở đây nữa", "Cẩn thận vẫn hơn", "Ngươi đi vòng bảy con phố, đổi ba bộ quần áo. Về tới nhà, ngươi ngồi cắt hết rễ sâm cho cong về đủ mọi phía.", "lt+60 xp+20", 2],
@@ -210,7 +210,7 @@
   KB.mophong = {
     ten: "Cây bút viết trước đời mình", goi: "Cây bút", truc: ["Sống theo", "Viết lại"],
     luat: "Mỗi quyển được viết nháp trước trận lớn một lần, xem mình chết thế nào. Chết nháp càng nhiều, càng khôn.",
-    mo: { x: "Ngươi mua một cây bút cũ ở hàng đồng nát, về nhà chấm mực viết thử tên mình. Bút không dừng lại. Nó viết tiếp, bằng đúng nét chữ của ngươi:\n\n\"Năm mười chín tuổi, {T} ăn phải nấm lạ, chết. Năm mười chín tuổi, {T} không ăn nấm, bị trâu húc, chết. Năm mười chín tuổi, {T} ở nhà cả ngày, trần nhà sập, chết.\" Bút ngừng lại, như đang nghĩ. \"Năm mười chín tuổi, {T} mua một cây bút cũ.\"" },
+    mo: { bg: "kb_mophong", x: "Ngươi mua một cây bút cũ ở hàng đồng nát, về nhà chấm mực viết thử tên mình. Bút không dừng lại. Nó viết tiếp, bằng đúng nét chữ của ngươi:\n\n\"Năm mười chín tuổi, {T} ăn phải nấm lạ, chết. Năm mười chín tuổi, {T} không ăn nấm, bị trâu húc, chết. Năm mười chín tuổi, {T} ở nhà cả ngày, trần nhà sập, chết.\" Bút ngừng lại, như đang nghĩ. \"Năm mười chín tuổi, {T} mua một cây bút cũ.\"" },
     hoi: [
       { r: 1, t: "Bản nháp thứ bốn mươi", o: ["thanh", "chua", "quan"], x: "Bản nháp thứ bốn mươi viết rất dài. Trong đó ngươi làm một người buôn vải, lấy vợ, có hai đứa con, chết già bên bếp lửa. Không chém ai, không ai nhớ. Bên lề có một dòng, mực nhoè: \"Bản này tốt.\" Nét chữ là của ngươi. Nhưng ngươi chưa từng viết dòng ấy.", l: [
         ["Xé đi, chọn bản có nhiều sức mạnh nhất", "Công kích, khí huyết", "Ngươi chép theo từng chữ, tránh từng cái hố đã viết sẵn. Mọi việc đúng như trong giấy. Đúng tới mức hơi chán.", "atk+6 hp+4 xp+40", -2],
@@ -236,7 +236,7 @@
   KB.xuyenthu = {
     ten: "Vào vai phản diện", goi: "Nguyên tác", truc: ["Đúng vai", "Lệch vai"],
     luat: "Ngươi nhớ ra mình từng đọc cuốn truyện này. Trong đó, kẻ mang tên ngươi là phản diện, chết ở chương ba mươi bảy.",
-    mo: { x: "Đang ăn cơm, ngươi buông đũa. Ngươi nhớ ra rồi. Cái tên này, cái sân này, cả vết nứt trên trời kia. Ngươi từng đọc hết trong một đêm, dưới ánh đèn, ở một nơi không có linh khí.\n\nCuốn truyện có một nhân vật chính, là {B}. Và một tên phản diện nhỏ, hay cười khẩy, cướp đồ, đẩy người ta xuống vực, tới chương ba mươi bảy thì bị nhân vật chính một kiếm chém đôi. Tên hắn là {T}." },
+    mo: { bg: "kb_xuyenthu", x: "Đang ăn cơm, ngươi buông đũa. Ngươi nhớ ra rồi. Cái tên này, cái sân này, cả vết nứt trên trời kia. Ngươi từng đọc hết trong một đêm, dưới ánh đèn, ở một nơi không có linh khí.\n\nCuốn truyện có một nhân vật chính, là {B}. Và một tên phản diện nhỏ, hay cười khẩy, cướp đồ, đẩy người ta xuống vực, tới chương ba mươi bảy thì bị nhân vật chính một kiếm chém đôi. Tên hắn là {T}." },
     hoi: [
       { r: 1, t: "Chương bảy: bờ vực", o: ["nui", "sao", "cam", "di"], x: "Đúng chương bảy. {B} đứng bên bờ vực, lưng quay về phía ngươi. Theo truyện, ngươi sẽ đẩy, người ấy rơi xuống, nhặt được truyền thừa, ba năm sau quay lại báo thù. Dưới vực hẳn là truyền thừa đã trải sẵn rồi. {B} ngoái lại: \"Ngươi đứng đó làm gì? Gió to đấy.\"", l: [
         ["Đẩy, cho đúng cốt truyện", "Nhân vật chính sẽ được truyền thừa", "Ngươi nói khẽ: \"Xin lỗi. Bên dưới có quà.\" Rồi đẩy. Tiếng la nhỏ dần. Ngươi đứng trên bờ, cố cười khẩy cho đúng nét, cười rất tệ.", "xp+60 acdanh+4", -3],
@@ -262,7 +262,7 @@
   KB.quydi = {
     ten: "Kẻ tỉnh ở hai cõi", goi: "Tỉnh táo", truc: ["Tin cõi kia", "Tin cõi này"],
     luat: "Cứ ngủ ở đây thì tỉnh dậy ở chỗ khác. Đồ vật mang qua được. Không biết cõi nào là thật.",
-    mo: { x: "Ngươi tỉnh dậy trong một căn phòng trắng. Không có linh khí. Một người đàn bà bưng bát cháo ngồi bên giường, mắt thâm quầng. \"Con tỉnh rồi à? Đêm qua con lại nói mớ. Lại tu tiên à?\"\n\nNgươi chớp mắt. Vẫn là cái ổ rơm, trăng ngoài cửa sổ. Trong tay ngươi có một cái thìa nhôm, còn dính cháo." },
+    mo: { bg: "kb_quydi", x: "Ngươi tỉnh dậy trong một căn phòng trắng. Không có linh khí. Một người đàn bà bưng bát cháo ngồi bên giường, mắt thâm quầng. \"Con tỉnh rồi à? Đêm qua con lại nói mớ. Lại tu tiên à?\"\n\nNgươi chớp mắt. Vẫn là cái ổ rơm, trăng ngoài cửa sổ. Trong tay ngươi có một cái thìa nhôm, còn dính cháo." },
     hoi: [
       { r: 1, t: "Cái thìa", o: ["quan", "tran", "chua"], x: "Không ai ở đây từng thấy thứ kim loại nào nhẹ như cái thìa ấy. Thợ rèn cắn thử, mẻ cả răng. Đêm nay ngươi lại nằm xuống. Bên kia, người đàn bà đang gọt táo. \"Bác sĩ bảo con phải tự nói ra: vết nứt trên trời là do con tưởng tượng.\" Con dao gọt rất đều. Vỏ táo dài, không đứt.", l: [
         ["Nói theo: \"Là do con tưởng tượng.\"", "Người ấy sẽ vui", "Bà ấy khóc, ôm lấy ngươi, mùi xà phòng. Ngươi tỉnh dậy ở bên này, nhìn lên trời. Vết nứt mờ đi một chút. Chắc tại mây.", "hoi+100 xp-10", -3],
@@ -288,7 +288,7 @@
   KB.caudao = {
     ten: "Kẻ sống lâu", goi: "Trường sinh", truc: ["Ra tay", "Ẩn mình"],
     luat: "Ngươi không già đi. Nhưng sức yếu hơn người ta một bậc. Cứ sống tiếp là thắng, miễn đừng ai để ý.",
-    mo: { x: "Thầy lang bắt mạch cho ngươi, nhăn mặt, bắt lại, rồi đứng dậy kiểm tra xem có phải mình đang cầm nhầm cổ tay cái ghế không. \"Mạch này... không đi tới đâu cả. Nó đi vòng.\"\n\nBa mươi người cùng khoá với ngươi, ai cũng cao lên, đậm người ra, mọc râu. Ngươi thì không. Lão quét sân đi ngang qua, nói nhỏ: \"Loại này trời sinh ra để làm khán giả. Nhớ kỹ. Cứ có người hỏi tuổi thì bảo là ăn nhiều rau.\"" },
+    mo: { bg: "kb_caudao", x: "Thầy lang bắt mạch cho ngươi, nhăn mặt, bắt lại, rồi đứng dậy kiểm tra xem có phải mình đang cầm nhầm cổ tay cái ghế không. \"Mạch này... không đi tới đâu cả. Nó đi vòng.\"\n\nBa mươi người cùng khoá với ngươi, ai cũng cao lên, đậm người ra, mọc râu. Ngươi thì không. Lão quét sân đi ngang qua, nói nhỏ: \"Loại này trời sinh ra để làm khán giả. Nhớ kỹ. Cứ có người hỏi tuổi thì bảo là ăn nhiều rau.\"" },
     hoi: [
       { r: 1, t: "{B} đã có tóc bạc", o: ["thon", "tran", "quan"], x: "{B} rót rượu, tay hơi run. \"Ngươi vẫn y như hồi mới vào. Ta thì ghen đấy.\" Ngoài sân, con của {B} đang tập đi kiếm. Có kẻ đang tới đòi nợ máu nhà này, {B} không nói, nhưng ngươi thấy hành lý đã gói sẵn, chỉ gói phần đứa trẻ. Ngươi mà ra tay thì cả vùng sẽ biết mặt ngươi.", l: [
         ["Đêm ấy đi trước một bước, xử lý cho êm", "Không ai thấy", "Sáng ra kẻ đòi nợ không tới. Chẳng bao giờ tới nữa. {B} mở hành lý, treo áo của đứa nhỏ về chỗ cũ, rồi nhìn ngươi. \"Ngươi lại không ngủ được à?\" \"Ừ. Già rồi.\"", "xp+40 van+3", 1],
@@ -314,7 +314,7 @@
   KB.diemdanh = {
     ten: "Điểm danh khắp thiên hạ", goi: "Sổ điểm danh", truc: ["Gom hết", "Để lại"],
     luat: "Cứ tới một nơi chưa từng tới là được một món quà. Đi càng xa quà càng quý. Nhưng nơi ấy sẽ mất đi thứ gì đó.",
-    mo: { x: "Ngươi khắc tên mình lên gốc cây cho vui. Vỏ cây phập phồng, nhả ra một viên đan, còn ấm. Trong tay áo ngươi có một cuốn sổ mỏng ngươi chưa từng thấy, trang đầu đã có sẵn một dòng:\n\n\"{T}, có mặt.\" Bên dưới còn ba trăm sáu mươi tư dòng trống. Sáng hôm sau ngươi đi ngang gốc cây ấy. Nó vẫn xanh tốt. Chỉ là không ai trong làng nhớ ở đấy từng có một cái cây." },
+    mo: { bg: "kb_diemdanh", x: "Ngươi khắc tên mình lên gốc cây cho vui. Vỏ cây phập phồng, nhả ra một viên đan, còn ấm. Trong tay áo ngươi có một cuốn sổ mỏng ngươi chưa từng thấy, trang đầu đã có sẵn một dòng:\n\n\"{T}, có mặt.\" Bên dưới còn ba trăm sáu mươi tư dòng trống. Sáng hôm sau ngươi đi ngang gốc cây ấy. Nó vẫn xanh tốt. Chỉ là không ai trong làng nhớ ở đấy từng có một cái cây." },
     hoi: [
       { r: 1, t: "Nơi thứ ba mươi", o: ["ben", "chua", "di"], x: "Bến đò này từng nổi tiếng vì một câu hát. Ngươi điểm danh xong, được một thanh kiếm rất tốt, rồi nghe ông lái đò cất giọng hát. Hát tới câu thứ hai thì ông dừng lại, gãi đầu. \"Quái lạ. Câu sau là gì nhỉ?\" Cả bến không ai nhớ.", l: [
         ["Lên đường tới nơi kế tiếp", "Quà quý", "Sổ thêm một dòng, kiếm thêm một thanh. Sau lưng ngươi, ông lái đò chèo trong im lặng.", "do:r1 xp+30", -2],

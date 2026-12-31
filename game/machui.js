@@ -51,7 +51,7 @@
     HD.binh = lam((k) => G.kbBinh(k)); HD.nhapbut = lam(() => G.kbNhap()); HD.kbngay = lam(() => G.kbNgay());
 
     /* ---------- màn kết cục ---------- */
-    MAN.ketmoi = (c) => { const KET = KM.moiKet().reduce((a, x) => a + x.ds.length, 0), n = Object.keys(KM.lh().ket).length; datHinh(null); datNen("muagat"); if (AM && AM.keu) AM.keu("hiem"); let i = 0; dat('<button class="bia kc" data-a="tiep"><small>' + (c.moi ? "Kết cục mới" : "Kết cục") + '</small><h1 aria-label="' + esc(c.ten) + '">' + String(c.ten).split(" ").map((x) => '<span style="--i:' + i++ + '">' + esc(x) + "</span>").join(" ") + "</h1><i></i><p>Đã gặp " + n + " trên " + KET + " kết cục.</p>" + (c.disan ? '<p class="ds2">' + esc(c.disan) + ".</p>" : "") + "<em>Chạm để tiếp</em></button>", "quyen"); };
+    MAN.ketmoi = (c) => { const KET = KM.moiKet().reduce((a, x) => a + x.ds.length, 0), n = Object.keys(KM.lh().ket).length; datHinh(null); datNen(c.bg || "muagat"); if (AM && AM.keu) AM.keu("hiem"); let i = 0; dat('<button class="bia kc" data-a="tiep"><small>' + (c.moi ? "Kết cục mới" : "Kết cục") + '</small><h1 aria-label="' + esc(c.ten) + '">' + String(c.ten).split(" ").map((x) => '<span style="--i:' + i++ + '">' + esc(x) + "</span>").join(" ") + "</h1><i></i><p>Đã gặp " + n + " trên " + KET + " kết cục.</p>" + (c.disan ? '<p class="ds2">' + esc(c.disan) + ".</p>" : "") + "<em>Chạm để tiếp</em></button>", "quyen"); };
     TO.ketcuc = () => {
       const x = KM.lh(), a = KM.moiKet(), tong = a.reduce((s, y) => s + y.ds.length, 0), co1 = a.reduce((s, y) => s + y.ds.filter((z) => x.ket[z[0]]).length, 0), vm = Object.keys(x.vm).length;
       const doi = Object.keys(KM.LH.VM).filter((r) => x.vm[r]), duoc = Object.keys(KM.LH.VM).filter((r) => !x.vm[r] && x.xem[r]);
